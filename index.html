@@ -1,0 +1,46 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>MacroLens Personal</title>
+<style>
+:root{--bg:#f5f7f9;--fg:#17232e;--mute:#56697a;--line:#c9d3dc;--link:#075e8c;--box:#fff;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#121a21;--fg:#e5edf3;--mute:#9db0bf;--line:#31424f;--link:#76c4ee;--box:#1a252e;color-scheme:dark}}
+body{margin:0 auto;max-width:44rem;padding:1rem;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif}
+input,select,button{font:inherit;font-size:16px;padding:.5rem;border:1px solid var(--line);border-radius:6px;background:var(--box);color:var(--fg);width:100%;box-sizing:border-box;min-width:0}
+#filters{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}#q{grid-column:1/-1}
+label{font-size:.85rem;color:var(--mute)}article{border-top:1px solid var(--line);padding:.8rem 0;overflow-wrap:anywhere}
+a{color:var(--link)}h1{font-size:1.4rem;margin:0 0 .5rem}h2{font-size:1.05rem;margin:0}p{margin:.3rem 0}small{color:var(--mute);display:block}
+</style></head><body>
+<h1>MacroLens Personal</h1>
+<div id="filters"><input id="q" type="search" placeholder="Search titles and summaries" aria-label="Search"></div>
+<p id="status">Loading archive…</p>
+<button id="all">Load full archive</button>
+<details><summary>Source health</summary><div id="health"></div></details>
+<main id="list"></main><button id="more">Show more</button>
+<script>
+const $=id=>document.getElementById(id), F={pillars:"Pillar",countries:"Country",currencies:"Currency",industries:"Industry",institution:"Institution",source_type:"Source type"};
+let rows=[],months=[],shown=50,run="";
+const get=p=>fetch(p,{cache:"no-store"}).then(r=>{if(!r.ok)throw Error(p);return r.json()});
+const el=(tag,text,parent)=>{const e=document.createElement(tag);e.textContent=text;parent.append(e);return e};
+const when=s=>s?new Date(s).toLocaleString(undefined,{timeZoneName:"short"}):"not given";
+for(const k in F){const l=el("label",F[k],$("filters"));const s=el("select","",l);s.id=k}
+for(const[id,t]of[["from","Published from"],["to","Published to"]]){const i=el("input","",el("label",t,$("filters")));i.type="date";i.id=id}
+function options(){for(const k in F){const s=$(k),v=s.value;s.replaceChildren(new Option("All",""));
+[...new Set(rows.flatMap(r=>r[k]).filter(Boolean))].sort().forEach(x=>s.add(new Option(x.replace("_"," "),x)));s.value=v}}
+function render(){const words=$("q").value.toLowerCase().split(/\s+/).filter(Boolean),a=$("from").value,b=$("to").value;
+const hits=rows.filter(r=>{const t=(r.title+" "+r.summary+" "+r.source).toLowerCase(),d=(r.published||"").slice(0,10);
+return words.every(w=>t.includes(w))&&Object.keys(F).every(k=>!$(k).value||[].concat(r[k]).includes($(k).value))&&(!a||d>=a)&&(!b||(d&&d<=b))});
+$("status").textContent=`${hits.length} of ${rows.length} loaded items. Last collection: ${when(run)}`;
+$("list").replaceChildren();
+for(const r of hits.slice(0,shown)){const c=el("article","",$("list")),link=el("a",r.title,el("h2","",c));
+if(/^https?:/.test(r.url)){link.href=r.url;link.target="_blank";link.rel="noopener"}
+el("p",r.summary,c);el("small",`${r.source} (${r.source_type.replace("_"," ")}). Published: ${when(r.published)}. Collected: ${when(r.collected)}`,c);
+el("small",`Pillars: ${r.pillars.join(", ")}. Matched words: ${Object.values(r.evidence).flat().join(", ")||"none (source default)"}`,c);
+el("small",`Record ${r.id}. Feed: ${r.feed_url}`,c)}
+$("more").hidden=hits.length<=shown}
+async function load(n){const sets=await Promise.all(months.slice(0,n).map(m=>get(`data/${m}.json`)));
+rows=sets.flat().sort((x,y)=>(y.published||y.collected).localeCompare(x.published||x.collected));options();render();$("all").hidden=n>=months.length}
+document.addEventListener("input",()=>{shown=50;render()});$("more").onclick=()=>{shown+=50;render()};
+$("all").onclick=()=>load(months.length);
+(async()=>{try{const h=await get("data/health.json");run=h.run;months=await get("data/months.json");
+h.sources.forEach(s=>el("p",`${s.ok?"Working":"Failed"}: ${s.source} (${s.items} items) ${s.error}`,$("health")));await load(2)}
+catch(e){$("status").textContent="No data yet. Run the Collect workflow in the Actions tab, then reload."}})();
+</script></body></html>
