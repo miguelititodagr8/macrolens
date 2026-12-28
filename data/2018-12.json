@@ -1,0 +1,30 @@
+[
+ {
+  "id": "b0a97fc10f58251f",
+  "title": "Gross Domestic Product for U.S. Virgin Islands (USVI), 2017",
+  "summary": "The estimates of GDP for the USVI show that real GDP - GDP adjusted to remove price changes - decreased 1.7 percent in 2017 after increasing 0.9 percent in 2016. For comparison, real GDP for the United States (excluding the territories) increased 2.2 percent in 2017 after increasing 1.6 percent in 2",
+  "url": "https://www.bea.gov/news/2018/us-virgin-islands-gdp-decreases-2017",
+  "source": "BEA releases",
+  "source_type": "statistics",
+  "institution": "BEA",
+  "feed_url": "https://apps.bea.gov/rss/rss.xml",
+  "published": "2018-12-17T13:30:00+00:00",
+  "collected": "2026-12-28T22:13:41.835557+00:00",
+  "pillars": [
+   "Growth"
+  ],
+  "evidence": {
+   "Growth": [
+    "GDP",
+    "Gross Domestic"
+   ]
+  },
+  "countries": [
+   "US"
+  ],
+  "currencies": [
+   "USD"
+  ],
+  "industries": []
+ }
+]

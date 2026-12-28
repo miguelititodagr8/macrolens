@@ -1,0 +1,53 @@
+[
+ {
+  "id": "5f3ce8569825b530",
+  "title": "State Quarterly Personal Income, 3rd quarter 2019",
+  "summary": "State personal income increased 3.8 percent at an annual rate in the third quarter of 2019, a deceleration from the 4.4 percent increase in the second quarter. The percent change in personal income across all states ranged from 15.2 percent in South Dakota to 1.9 percent in West Virginia and Wyoming",
+  "url": "https://www.bea.gov/news/2019/state-personal-income-third-quarter-2019",
+  "source": "BEA releases",
+  "source_type": "statistics",
+  "institution": "BEA",
+  "feed_url": "https://apps.bea.gov/rss/rss.xml",
+  "published": "2019-12-18T13:30:00+00:00",
+  "collected": "2026-12-28T22:13:41.835557+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [
+   "US"
+  ],
+  "currencies": [
+   "USD"
+  ],
+  "industries": []
+ },
+ {
+  "id": "20f7377395868f34",
+  "title": "Local Area Gross Domestic Product, 2018",
+  "summary": "Real gross domestic product (GDP) increased in 2,375 counties, decreased in 717, and was unchanged in 21 in 2018, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). The percentage change in real GDP ranged from 86.5 percent in Jackson County, WV, to -44.0 percent in",
+  "url": "https://www.bea.gov/news/2019/local-area-gross-domestic-product-2018",
+  "source": "BEA releases",
+  "source_type": "statistics",
+  "institution": "BEA",
+  "feed_url": "https://apps.bea.gov/rss/rss.xml",
+  "published": "2019-12-12T13:30:00+00:00",
+  "collected": "2026-12-28T22:13:41.835557+00:00",
+  "pillars": [
+   "Growth"
+  ],
+  "evidence": {
+   "Growth": [
+    "GDP",
+    "Gross Domestic"
+   ]
+  },
+  "countries": [
+   "US"
+  ],
+  "currencies": [
+   "USD"
+  ],
+  "industries": []
+ }
+]

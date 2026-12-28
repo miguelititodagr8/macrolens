@@ -1,0 +1,29 @@
+[
+ {
+  "id": "ce78bc9fd290275f",
+  "title": "Summary Estimates for Multinational Companies, 2011",
+  "summary": "U.S. multinational companies: U.S. and foreign operations: Worldwide employment by U.S. multinational companies (MNCs) increased 1.5 percent in 2011 to 34.5 million workers, with the increase primarily reflecting increases abroad. Employment in the United States by majority-owned U.S. affiliates of ",
+  "url": "https://apps.bea.gov/newsreleases/international/mnc/2013/mnc2011.htm",
+  "source": "BEA releases",
+  "source_type": "statistics",
+  "institution": "BEA",
+  "feed_url": "https://apps.bea.gov/rss/rss.xml",
+  "published": "2013-04-18T12:30:00+00:00",
+  "collected": "2026-12-28T22:13:41.835557+00:00",
+  "pillars": [
+   "Growth"
+  ],
+  "evidence": {
+   "Growth": [
+    "employment"
+   ]
+  },
+  "countries": [
+   "US"
+  ],
+  "currencies": [
+   "USD"
+  ],
+  "industries": []
+ }
+]

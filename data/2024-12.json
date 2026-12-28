@@ -1,0 +1,57 @@
+[
+ {
+  "id": "de5bd62f33318be0",
+  "title": "Real Personal Consumption Expenditures by State and Real Personal Income by State and Metropolitan Area, 2023",
+  "summary": "Real personal consumption expenditures (PCE) by state increased in 48 states and the District of Columbia in 2023, with the percent change ranging from 7.3 percent in Maine to -0.6 percent in Alabama. Real PCE for the nation increased 2.5 percent in 2023. Full Text",
+  "url": "https://www.bea.gov/news/2024/real-personal-consumption-expenditures-state-and-real-personal-income-state-and",
+  "source": "BEA releases",
+  "source_type": "statistics",
+  "institution": "BEA",
+  "feed_url": "https://apps.bea.gov/rss/rss.xml",
+  "published": "2024-12-12T13:30:00+00:00",
+  "collected": "2026-12-28T22:13:41.835557+00:00",
+  "pillars": [
+   "Inflation"
+  ],
+  "evidence": {
+   "Inflation": [
+    "PCE"
+   ]
+  },
+  "countries": [
+   "US"
+  ],
+  "currencies": [
+   "USD"
+  ],
+  "industries": []
+ },
+ {
+  "id": "4bfe0ea4e1b89fcd",
+  "title": "Gross Domestic Product by County and Metropolitan Area, 2023",
+  "summary": "In 2023, real gross domestic product (GDP) increased in 2,357 counties, decreased in 734 counties, and was unchanged in 23 counties. The percent change in real GDP ranged from 125.8 percent in Throckmorton County, TX, to -39.6 percent in Lincoln County, WA. Full Text",
+  "url": "https://www.bea.gov/news/2024/gross-domestic-product-county-and-metropolitan-area-2023",
+  "source": "BEA releases",
+  "source_type": "statistics",
+  "institution": "BEA",
+  "feed_url": "https://apps.bea.gov/rss/rss.xml",
+  "published": "2024-12-04T13:30:00+00:00",
+  "collected": "2026-12-28T22:13:41.835557+00:00",
+  "pillars": [
+   "Growth"
+  ],
+  "evidence": {
+   "Growth": [
+    "GDP",
+    "Gross Domestic"
+   ]
+  },
+  "countries": [
+   "US"
+  ],
+  "currencies": [
+   "USD"
+  ],
+  "industries": []
+ }
+]

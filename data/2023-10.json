@@ -1,0 +1,31 @@
+[
+ {
+  "id": "8578a0ba34ea9f8f",
+  "title": "Gross Domestic Product for American Samoa, 2022",
+  "summary": "Real gross domestic product (GDP) for American Samoa increased 1.8 percent in 2022 after decreasing 0.8 percent in 2021. The increase in real GDP reflected increases in government spending and exports. Personal consumption expenditures, private fixed investment, and private inventory investment subt",
+  "url": "https://www.bea.gov/news/2023/gross-domestic-product-american-samoa-2022",
+  "source": "BEA releases",
+  "source_type": "statistics",
+  "institution": "BEA",
+  "feed_url": "https://apps.bea.gov/rss/rss.xml",
+  "published": "2023-10-20T19:30:00+00:00",
+  "collected": "2026-12-28T22:13:41.835557+00:00",
+  "pillars": [
+   "Growth"
+  ],
+  "evidence": {
+   "Growth": [
+    "GDP",
+    "Gross Domestic",
+    "exports"
+   ]
+  },
+  "countries": [
+   "US"
+  ],
+  "currencies": [
+   "USD"
+  ],
+  "industries": []
+ }
+]

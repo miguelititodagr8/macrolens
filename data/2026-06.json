@@ -1,0 +1,117 @@
+[
+ {
+  "id": "f6d108fce5d88b82",
+  "title": "2026-06-23 - Swiss balance of payments and international investment position",
+  "summary": "",
+  "url": "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20260623",
+  "source": "Swiss National Bank",
+  "source_type": "central_bank",
+  "institution": "SNB",
+  "feed_url": "https://www.snb.ch/public/en/rss/pressrel",
+  "published": "2026-06-23T07:00:00+00:00",
+  "collected": "2026-12-28T22:13:41.835557+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Switzerland"
+  ],
+  "currencies": [
+   "CHF"
+  ],
+  "industries": []
+ },
+ {
+  "id": "1cb341651f07d1ff",
+  "title": "2026-06-22 - SNB adjusts remuneration of sight deposits",
+  "summary": "",
+  "url": "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20260622",
+  "source": "Swiss National Bank",
+  "source_type": "central_bank",
+  "institution": "SNB",
+  "feed_url": "https://www.snb.ch/public/en/rss/pressrel",
+  "published": "2026-06-22T07:30:00+00:00",
+  "collected": "2026-12-28T22:13:41.835557+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Switzerland"
+  ],
+  "currencies": [
+   "CHF"
+  ],
+  "industries": []
+ },
+ {
+  "id": "82692a9e064369f7",
+  "title": "Personal Income and Outlays, May 2026",
+  "summary": "Personal income increased $181.6 billion (0.7 percent at a monthly rate) in May, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)-personal income less personal current taxes-increased $164.9 billion (0.7 percent), and personal cons",
+  "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-may-2026",
+  "source": "BEA releases",
+  "source_type": "statistics",
+  "institution": "BEA",
+  "feed_url": "https://apps.bea.gov/rss/rss.xml",
+  "published": "2026-06-25T12:30:00+00:00",
+  "collected": "2026-12-28T22:13:41.835557+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {
+   "Policy": [
+    "taxes"
+   ]
+  },
+  "countries": [
+   "US"
+  ],
+  "currencies": [
+   "USD"
+  ],
+  "industries": []
+ },
+ {
+  "id": "98a196a7a19e9c7c",
+  "title": "New Foreign Direct Investment in the United States, 2025",
+  "summary": "Expenditures by foreign direct investors to acquire, establish, or expand U.S. businesses totaled $232.2 billion in 2025, according to preliminary statistics released today by the U.S. Bureau of Economic Analysis. Expenditures increased $76.8 billion, or 49.5 percent, from 2024 levels. As in previou",
+  "url": "https://www.bea.gov/news/2026/new-foreign-direct-investment-united-states-2025",
+  "source": "BEA releases",
+  "source_type": "statistics",
+  "institution": "BEA",
+  "feed_url": "https://apps.bea.gov/rss/rss.xml",
+  "published": "2026-06-10T12:30:00+00:00",
+  "collected": "2026-12-28T22:13:41.835557+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [
+   "US"
+  ],
+  "currencies": [
+   "USD"
+  ],
+  "industries": []
+ },
+ {
+  "id": "39e73d380305ad08",
+  "title": "Why Gen Z are planning for life without a state pension",
+  "summary": "Many younger people do not believe the state pension will exist when they are older",
+  "url": "https://www.bbc.co.uk/news/articles/c8e2yp1gg37o",
+  "source": "BBC Business",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+  "published": "2026-06-30T23:05:19+00:00",
+  "collected": "2026-12-28T22:13:41.835557+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
+ }
+]

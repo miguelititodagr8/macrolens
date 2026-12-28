@@ -1,0 +1,30 @@
+[
+ {
+  "id": "4eded2e4bf79d512",
+  "title": "Benchmark Input-Output Account of the U.S. Economy, 2007",
+  "summary": "The Bureau of Economic Analysis (BEA) today released its 2007 Benchmark Input-Output (I-O) Account of the U.S. Economy. This widely used account--which provided the foundation for BEA's 2013 comprehensive revision of its gross domestic product (GDP) statistics--offers a comprehensive picture of the ",
+  "url": "https://apps.bea.gov/newsreleases/industry/io/2013/io1213.htm",
+  "source": "BEA releases",
+  "source_type": "statistics",
+  "institution": "BEA",
+  "feed_url": "https://apps.bea.gov/rss/rss.xml",
+  "published": "2013-12-18T15:30:00+00:00",
+  "collected": "2026-12-28T22:13:41.835557+00:00",
+  "pillars": [
+   "Growth"
+  ],
+  "evidence": {
+   "Growth": [
+    "GDP",
+    "gross domestic"
+   ]
+  },
+  "countries": [
+   "US"
+  ],
+  "currencies": [
+   "USD"
+  ],
+  "industries": []
+ }
+]

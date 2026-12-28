@@ -1,0 +1,30 @@
+[
+ {
+  "id": "9fecf4536fc26d66",
+  "title": "Gross Domestic Product for the CNMI, 2019",
+  "summary": "The estimates of GDP for the CNMI show that real GDP-GDP adjusted to remove price changes-decreased 11.2 percent in 2019 after decreasing 19.3 percent in 2018. This release also includes the results of a comprehensive update of the territorial economic accounts. Full Text",
+  "url": "https://www.bea.gov/news/2021/gross-domestic-product-cnmi-2019",
+  "source": "BEA releases",
+  "source_type": "statistics",
+  "institution": "BEA",
+  "feed_url": "https://apps.bea.gov/rss/rss.xml",
+  "published": "2021-04-06T23:00:00+00:00",
+  "collected": "2026-12-28T22:13:41.835557+00:00",
+  "pillars": [
+   "Growth"
+  ],
+  "evidence": {
+   "Growth": [
+    "GDP",
+    "Gross Domestic"
+   ]
+  },
+  "countries": [
+   "US"
+  ],
+  "currencies": [
+   "USD"
+  ],
+  "industries": []
+ }
+]

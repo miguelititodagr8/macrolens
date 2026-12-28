@@ -1,0 +1,29 @@
+[
+ {
+  "id": "b399a677a9ef443e",
+  "title": "Personal Consumption Expenditures by State, 2023",
+  "summary": "Personal consumption expenditures (PCE) increased in all 50 states and the District of Columbia in 2023. The percent change ranged from 8.1 percent in Florida to 4.7 percent in Iowa. Nationally, current-dollar PCE increased 6.4 percent in 2023 after increasing 9.8 percent in 2022. Full Text",
+  "url": "https://www.bea.gov/news/2024/personal-consumption-expenditures-state-2023",
+  "source": "BEA releases",
+  "source_type": "statistics",
+  "institution": "BEA",
+  "feed_url": "https://apps.bea.gov/rss/rss.xml",
+  "published": "2024-10-03T12:30:00+00:00",
+  "collected": "2026-12-28T22:13:41.835557+00:00",
+  "pillars": [
+   "Inflation"
+  ],
+  "evidence": {
+   "Inflation": [
+    "PCE"
+   ]
+  },
+  "countries": [
+   "US"
+  ],
+  "currencies": [
+   "USD"
+  ],
+  "industries": []
+ }
+]

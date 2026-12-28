@@ -1,0 +1,31 @@
+[
+ {
+  "id": "c0195f917e6053f0",
+  "title": "Gross Domestic Product by Metropolitan Area, 2016",
+  "summary": "Real gross domestic product (GDP) increased in 267 out of 382 metropolitan areas in 2016. Real GDP by metropolitan area growth ranged from 8.1 percent in Lake Charles, LA and Bend-Redmond, OR to -13.3 percent in Odessa, TX. Real GDP for U.S. metropolitan areas grew 1.7 percent in 2016, led by growth",
+  "url": "https://apps.bea.gov/newsreleases/regional/gdp_metro/2017/gdp_metro0917.htm",
+  "source": "BEA releases",
+  "source_type": "statistics",
+  "institution": "BEA",
+  "feed_url": "https://apps.bea.gov/rss/rss.xml",
+  "published": "2017-09-20T12:30:00+00:00",
+  "collected": "2026-12-28T22:13:41.835557+00:00",
+  "pillars": [
+   "Growth"
+  ],
+  "evidence": {
+   "Growth": [
+    "GDP",
+    "Gross Domestic",
+    "growth"
+   ]
+  },
+  "countries": [
+   "US"
+  ],
+  "currencies": [
+   "USD"
+  ],
+  "industries": []
+ }
+]

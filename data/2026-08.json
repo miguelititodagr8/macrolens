@@ -1,0 +1,77 @@
+[
+ {
+  "id": "63b5aa2e9c28bbbf",
+  "title": "2026-08-17 - New Director at Study Center Gerzensee",
+  "summary": "",
+  "url": "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20260817",
+  "source": "Swiss National Bank",
+  "source_type": "central_bank",
+  "institution": "SNB",
+  "feed_url": "https://www.snb.ch/public/en/rss/pressrel",
+  "published": "2026-08-17T11:00:00+00:00",
+  "collected": "2026-12-28T22:13:41.835557+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Switzerland"
+  ],
+  "currencies": [
+   "CHF"
+  ],
+  "industries": []
+ },
+ {
+  "id": "57f8a37b788e6733",
+  "title": "2026-08-12 - Swiss National Bank welcomes measures to strengthen ‘too big to fail’ regulations",
+  "summary": "",
+  "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20260812",
+  "source": "Swiss National Bank",
+  "source_type": "central_bank",
+  "institution": "SNB",
+  "feed_url": "https://www.snb.ch/public/en/rss/pressrel",
+  "published": "2026-08-12T12:30:00+00:00",
+  "collected": "2026-12-28T22:13:41.835557+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Switzerland"
+  ],
+  "currencies": [
+   "CHF"
+  ],
+  "industries": [
+   "Banking & finance"
+  ]
+ },
+ {
+  "id": "5895968b941e893a",
+  "title": "Personal Income and Outlays, July 2026",
+  "summary": "Personal income increased $115.1 billion (0.4 percent at a monthly rate) in July, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)-personal income less personal current taxes-increased $125.9 billion (0.5 percent), and personal con",
+  "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-july-2026",
+  "source": "BEA releases",
+  "source_type": "statistics",
+  "institution": "BEA",
+  "feed_url": "https://apps.bea.gov/rss/rss.xml",
+  "published": "2026-08-26T12:30:00+00:00",
+  "collected": "2026-12-28T22:13:41.835557+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {
+   "Policy": [
+    "taxes"
+   ]
+  },
+  "countries": [
+   "US"
+  ],
+  "currencies": [
+   "USD"
+  ],
+  "industries": []
+ }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "id": "2b15ffc34756b58a",
+  "title": "Gross Domestic Product by County, 2021",
+  "summary": "Real gross domestic product (GDP) increased in 2,404 counties, decreased in 691 counties, and was unchanged in 17 counties in 2021. The percent change in real GDP ranged from 81.8 percent in Coke County, TX, to -34.8 percent in Chouteau County, MT. Full Text",
+  "url": "https://www.bea.gov/news/2022/gross-domestic-product-county-2021",
+  "source": "BEA releases",
+  "source_type": "statistics",
+  "institution": "BEA",
+  "feed_url": "https://apps.bea.gov/rss/rss.xml",
+  "published": "2022-12-08T13:30:00+00:00",
+  "collected": "2026-12-28T22:13:41.835557+00:00",
+  "pillars": [
+   "Growth"
+  ],
+  "evidence": {
+   "Growth": [
+    "GDP",
+    "Gross Domestic"
+   ]
+  },
+  "countries": [
+   "US"
+  ],
+  "currencies": [
+   "USD"
+  ],
+  "industries": []
+ }
+]

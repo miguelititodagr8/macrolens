@@ -1,0 +1,78 @@
+[
+ {
+  "id": "ebc55d5daf57ed05",
+  "title": "Gross Domestic Product for the Commonwealth of the Northern Mariana Islands, 2021 and 2022",
+  "summary": "Real gross domestic product (GDP) for the Commonwealth of the Northern Mariana Islands increased 16.7 percent in 2022 and 5.1 percent in 2021 after decreasing 29.1 percent in 2020. The growth in real GDP from 2021 to 2022 reflected increases in exports, government spending, and private fixed investm",
+  "url": "https://www.bea.gov/news/2024/gross-domestic-product-commonwealth-northern-mariana-islands-2021-and-2022",
+  "source": "BEA releases",
+  "source_type": "statistics",
+  "institution": "BEA",
+  "feed_url": "https://apps.bea.gov/rss/rss.xml",
+  "published": "2024-11-21T23:00:00+00:00",
+  "collected": "2026-12-28T22:13:41.835557+00:00",
+  "pillars": [
+   "Growth"
+  ],
+  "evidence": {
+   "Growth": [
+    "GDP",
+    "Gross Domestic",
+    "growth",
+    "exports"
+   ]
+  },
+  "countries": [
+   "US"
+  ],
+  "currencies": [
+   "USD"
+  ],
+  "industries": []
+ },
+ {
+  "id": "02c3b1510bbb8b17",
+  "title": "Outdoor Recreation Satellite Account, U.S. and States, 2023",
+  "summary": "The U.S. Bureau of Economic Analysis released statistics today measuring the outdoor recreation economy for the nation, all 50 states, and the District of Columbia. The new U.S. data show that the value added of the outdoor recreation economy accounted for 2.3 percent ($639.5 billion) of current-dol",
+  "url": "https://www.bea.gov/news/2024/outdoor-recreation-satellite-account-us-and-states-2023",
+  "source": "BEA releases",
+  "source_type": "statistics",
+  "institution": "BEA",
+  "feed_url": "https://apps.bea.gov/rss/rss.xml",
+  "published": "2024-11-20T15:00:00+00:00",
+  "collected": "2026-12-28T22:13:41.835557+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [
+   "US"
+  ],
+  "currencies": [
+   "USD"
+  ],
+  "industries": []
+ },
+ {
+  "id": "64789aa0e3c0db9f",
+  "title": "Personal Income by County and Metropolitan Area, 2023",
+  "summary": "In 2023, personal income, in current dollars, increased in 2,814 counties, decreased in 295, and was unchanged in five counties in 2023. Personal income increased 6.0 percent in the metropolitan portion of the United States and 4.7 percent in the nonmetropolitan portion. Full Text",
+  "url": "https://www.bea.gov/news/2024/personal-income-county-and-metropolitan-area-2023",
+  "source": "BEA releases",
+  "source_type": "statistics",
+  "institution": "BEA",
+  "feed_url": "https://apps.bea.gov/rss/rss.xml",
+  "published": "2024-11-14T13:30:00+00:00",
+  "collected": "2026-12-28T22:13:41.835557+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [
+   "US"
+  ],
+  "currencies": [
+   "USD"
+  ],
+  "industries": []
+ }
+]

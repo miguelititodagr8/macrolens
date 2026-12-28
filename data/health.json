@@ -1,0 +1,120 @@
+{
+ "run": "2026-12-28T22:13:41.835557+00:00",
+ "new": 800,
+ "sources": [
+  {
+   "source": "Federal Reserve press",
+   "ok": true,
+   "items": 20,
+   "error": ""
+  },
+  {
+   "source": "Federal Reserve speeches",
+   "ok": true,
+   "items": 15,
+   "error": ""
+  },
+  {
+   "source": "ECB press and speeches",
+   "ok": true,
+   "items": 15,
+   "error": ""
+  },
+  {
+   "source": "Bank of England news",
+   "ok": true,
+   "items": 50,
+   "error": ""
+  },
+  {
+   "source": "Bank of Japan",
+   "ok": true,
+   "items": 49,
+   "error": ""
+  },
+  {
+   "source": "Bank of Canada",
+   "ok": true,
+   "items": 10,
+   "error": ""
+  },
+  {
+   "source": "RBA media releases",
+   "ok": true,
+   "items": 1,
+   "error": ""
+  },
+  {
+   "source": "Swiss National Bank",
+   "ok": true,
+   "items": 20,
+   "error": ""
+  },
+  {
+   "source": "BIS central bank speeches",
+   "ok": true,
+   "items": 50,
+   "error": ""
+  },
+  {
+   "source": "BLS latest numbers",
+   "ok": true,
+   "items": 1,
+   "error": ""
+  },
+  {
+   "source": "BEA releases",
+   "ok": true,
+   "items": 51,
+   "error": ""
+  },
+  {
+   "source": "Eurostat news",
+   "ok": false,
+   "items": 0,
+   "error": "no items parsed"
+  },
+  {
+   "source": "ONS release calendar",
+   "ok": true,
+   "items": 10,
+   "error": ""
+  },
+  {
+   "source": "Statistics Canada Daily",
+   "ok": true,
+   "items": 360,
+   "error": ""
+  },
+  {
+   "source": "White House news",
+   "ok": true,
+   "items": 30,
+   "error": ""
+  },
+  {
+   "source": "HM Treasury",
+   "ok": true,
+   "items": 20,
+   "error": ""
+  },
+  {
+   "source": "BBC Business",
+   "ok": true,
+   "items": 50,
+   "error": ""
+  },
+  {
+   "source": "BBC World",
+   "ok": true,
+   "items": 23,
+   "error": ""
+  },
+  {
+   "source": "UN News",
+   "ok": true,
+   "items": 30,
+   "error": ""
+  }
+ ]
+}

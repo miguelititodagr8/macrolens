@@ -1,0 +1,29 @@
+[
+ {
+  "id": "27ed2f4eafaa0e98",
+  "title": "Marine Economy Satellite Account, 2023",
+  "summary": "The Marine Economy Satellite Account statistics released today by the U.S. Bureau of Economic Analysis show the marine economy accounted for $511.0 billion, or 1.8 percent, of current-dollar U.S. gross domestic product in 2023, an increase from $482.4 billion in 2022. The marine economy accounted fo",
+  "url": "https://www.bea.gov/news/2025/marine-economy-satellite-account-2023",
+  "source": "BEA releases",
+  "source_type": "statistics",
+  "institution": "BEA",
+  "feed_url": "https://apps.bea.gov/rss/rss.xml",
+  "published": "2025-06-05T14:00:00+00:00",
+  "collected": "2026-12-28T22:13:41.835557+00:00",
+  "pillars": [
+   "Growth"
+  ],
+  "evidence": {
+   "Growth": [
+    "gross domestic"
+   ]
+  },
+  "countries": [
+   "US"
+  ],
+  "currencies": [
+   "USD"
+  ],
+  "industries": []
+ }
+]

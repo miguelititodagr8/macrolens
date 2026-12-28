@@ -1,0 +1,25 @@
+[
+ {
+  "id": "8da993f12459cafc",
+  "title": "Real Personal Income by State and Metropolitan Area, 2019",
+  "summary": "Real state personal income grew 2.4 percent in 2019 after increasing 3.1 percent in 2018, according to estimates released today by the Bureau of Economic Analysis (BEA). Real state personal income is a state's current-dollar personal income adjusted by the state's regional price parity and the natio",
+  "url": "https://www.bea.gov/news/2020/real-personal-income-state-and-metropolitan-area-2019",
+  "source": "BEA releases",
+  "source_type": "statistics",
+  "institution": "BEA",
+  "feed_url": "https://apps.bea.gov/rss/rss.xml",
+  "published": "2020-12-15T13:30:00+00:00",
+  "collected": "2026-12-28T22:13:41.835557+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [
+   "US"
+  ],
+  "currencies": [
+   "USD"
+  ],
+  "industries": []
+ }
+]

@@ -1,0 +1,203 @@
+[
+ {
+  "id": "b2f2c51e5210cf77",
+  "title": "G7 2026 Cross-Border Coordination Exercise (CBCE)",
+  "summary": "The G7 Cyber Expert Group (CEG) successfully concluded its 2026 Cross-border coordination exercise (CBCE) on May 18, 2026. This exercise demonstrates the Group’s ongoing commitment to strengthening cyber resilience across the G7 financial sector.",
+  "url": "https://www.bankofcanada.ca/2026/07/g7-2026-cross-border-coordination-exercise-cbce/",
+  "source": "Bank of Canada",
+  "source_type": "central_bank",
+  "institution": "Bank of Canada",
+  "feed_url": "https://www.bankofcanada.ca/content_type/press-releases/feed/",
+  "published": "2026-07-31T09:30:53+00:00",
+  "collected": "2026-12-28T22:13:41.835557+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Canada"
+  ],
+  "currencies": [
+   "CAD"
+  ],
+  "industries": []
+ },
+ {
+  "id": "3c66eae09b982300",
+  "title": "Bank of Canada publishes its 2027 schedule for policy interest rate announcements and other major publications",
+  "summary": "The Bank of Canada today published its 2027 schedule for policy interest rate announcements and the release of the quarterly Monetary Policy Report.",
+  "url": "https://www.bankofcanada.ca/2026/07/bank-canada-publishes-2027-schedule-policy-interest-rate-announcements-other-major-publications/",
+  "source": "Bank of Canada",
+  "source_type": "central_bank",
+  "institution": "Bank of Canada",
+  "feed_url": "https://www.bankofcanada.ca/content_type/press-releases/feed/",
+  "published": "2026-07-27T10:00:38+00:00",
+  "collected": "2026-12-28T22:13:41.835557+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {
+   "Policy": [
+    "Monetary Policy",
+    "interest rate"
+   ]
+  },
+  "countries": [
+   "Canada"
+  ],
+  "currencies": [
+   "CAD"
+  ],
+  "industries": [
+   "Banking & finance"
+  ]
+ },
+ {
+  "id": "39865c9d91fe4bd8",
+  "title": "2026-07-31 - Interim results of the Swiss National Bank as at 30 June 2026",
+  "summary": "",
+  "url": "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20260731",
+  "source": "Swiss National Bank",
+  "source_type": "central_bank",
+  "institution": "SNB",
+  "feed_url": "https://www.snb.ch/public/en/rss/pressrel",
+  "published": "2026-07-31T05:15:00+00:00",
+  "collected": "2026-12-28T22:13:41.835557+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Switzerland"
+  ],
+  "currencies": [
+   "CHF"
+  ],
+  "industries": [
+   "Banking & finance"
+  ]
+ },
+ {
+  "id": "59a9de9aba30d7a7",
+  "title": "2026-07-02 - Publication of Financial Stability Report 2026",
+  "summary": "",
+  "url": "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20260702",
+  "source": "Swiss National Bank",
+  "source_type": "central_bank",
+  "institution": "SNB",
+  "feed_url": "https://www.snb.ch/public/en/rss/pressrel",
+  "published": "2026-07-02T04:30:00+00:00",
+  "collected": "2026-12-28T22:13:41.835557+00:00",
+  "pillars": [
+   "Monetary Risk"
+  ],
+  "evidence": {
+   "Monetary Risk": [
+    "Financial Stability"
+   ]
+  },
+  "countries": [
+   "Switzerland"
+  ],
+  "currencies": [
+   "CHF"
+  ],
+  "industries": []
+ },
+ {
+  "id": "5a0547ffcaa7a57e",
+  "title": "Personal Income and Outlays, June 2026",
+  "summary": "Personal income increased $54.9 billion (0.2 percent at a monthly rate) in June, according to estimates released today by the U.S. Bureau of Economic Analysis (BEA). Disposable personal income (DPI)-personal income less personal current taxes-increased $48.3 billion (0.2 percent), and personal consu",
+  "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-june-2026",
+  "source": "BEA releases",
+  "source_type": "statistics",
+  "institution": "BEA",
+  "feed_url": "https://apps.bea.gov/rss/rss.xml",
+  "published": "2026-07-30T12:30:00+00:00",
+  "collected": "2026-12-28T22:13:41.835557+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {
+   "Policy": [
+    "taxes"
+   ]
+  },
+  "countries": [
+   "US"
+  ],
+  "currencies": [
+   "USD"
+  ],
+  "industries": []
+ },
+ {
+  "id": "e96dc7902ddcfa54",
+  "title": "Direct Investment by Country and Industry, 2025",
+  "summary": "The U.S. direct investment abroad position, or cumulative level of investment, increased $438.1 billion to $7.14 trillion at the end of 2025, according to statistics released today by the U.S. Bureau of Economic Analysis. The increase was led by a $350.2 billion increase in the position in Europe, p",
+  "url": "https://www.bea.gov/news/2026/direct-investment-country-and-industry-2025",
+  "source": "BEA releases",
+  "source_type": "statistics",
+  "institution": "BEA",
+  "feed_url": "https://apps.bea.gov/rss/rss.xml",
+  "published": "2026-07-21T12:30:00+00:00",
+  "collected": "2026-12-28T22:13:41.835557+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [
+   "US"
+  ],
+  "currencies": [
+   "USD"
+  ],
+  "industries": []
+ },
+ {
+  "id": "93c89f0c3311c178",
+  "title": "Activities of U.S. Affiliates of Foreign Multinational Enterprises, 2024",
+  "summary": "Majority-owned U.S. affiliates of foreign multinational enterprises employed 8.57 million workers in the United States in 2024, a 0.2 percent increase from 8.56 million workers in 2023, according to statistics on U.S. affiliate operations and finances released today by the U.S. Bureau of Economic An",
+  "url": "https://www.bea.gov/news/2026/activities-us-affiliates-foreign-multinational-enterprises-2024",
+  "source": "BEA releases",
+  "source_type": "statistics",
+  "institution": "BEA",
+  "feed_url": "https://apps.bea.gov/rss/rss.xml",
+  "published": "2026-07-10T12:30:00+00:00",
+  "collected": "2026-12-28T22:13:41.835557+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [
+   "US"
+  ],
+  "currencies": [
+   "USD"
+  ],
+  "industries": []
+ },
+ {
+  "id": "bd2989bb59a13283",
+  "title": "Why the UK is dithering over what to do about e-scooters",
+  "summary": "Why is it taking so long for the government to regulate them, and what are the consequences of delay?",
+  "url": "https://www.bbc.co.uk/news/articles/cn4nvn9w00no",
+  "source": "BBC Business",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+  "published": "2026-07-22T23:51:24+00:00",
+  "collected": "2026-12-28T22:13:41.835557+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [
+   "UK"
+  ],
+  "currencies": [
+   "GBP"
+  ],
+  "industries": []
+ }
+]

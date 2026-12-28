@@ -1,0 +1,25 @@
+[
+ {
+  "id": "ba33a4af209a0899",
+  "title": "Foreign Direct Investment by Country and Industry, 2017",
+  "summary": "In 2017, the U.S. direct investment abroad position increased to $6,013.3 billion and the foreign direct investment in the United States position increased to $4,025.5 billion, according to statistics released by the Bureau of Economic Analysis (BEA). The increases were mainly due to increased inves",
+  "url": "https://apps.bea.gov/newsreleases/international/fdici/2018/fdici0718.htm",
+  "source": "BEA releases",
+  "source_type": "statistics",
+  "institution": "BEA",
+  "feed_url": "https://apps.bea.gov/rss/rss.xml",
+  "published": "2018-07-30T12:30:00+00:00",
+  "collected": "2026-12-28T22:13:41.835557+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [
+   "US"
+  ],
+  "currencies": [
+   "USD"
+  ],
+  "industries": []
+ }
+]

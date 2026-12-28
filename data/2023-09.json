@@ -1,0 +1,25 @@
+[
+ {
+  "id": "51c373e6c6824f0b",
+  "title": "Personal Income by State, 2nd Quarter 2023",
+  "summary": "Personal income, in current dollars, increased in 49 states and the District of Columbia in the second quarter of 2023, with the percent change ranging from 6.1 percent in New York and the District of Columbia to -2.7 percent in Maine. Full Text",
+  "url": "https://www.bea.gov/news/2023/personal-income-state-2nd-quarter-2023",
+  "source": "BEA releases",
+  "source_type": "statistics",
+  "institution": "BEA",
+  "feed_url": "https://apps.bea.gov/rss/rss.xml",
+  "published": "2023-09-29T14:00:00+00:00",
+  "collected": "2026-12-28T22:13:41.835557+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [
+   "US"
+  ],
+  "currencies": [
+   "USD"
+  ],
+  "industries": []
+ }
+]

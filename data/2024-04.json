@@ -1,0 +1,32 @@
+[
+ {
+  "id": "ae6538ee412b2e61",
+  "title": "Gross Domestic Product for Guam, 2022",
+  "summary": "Real gross domestic product (GDP) for Guam increased 5.1 percent in 2022 after increasing 2.1 percent in 2021. The increase in real GDP reflected increases in exports, private fixed investment, government spending, and personal consumption expenditures. Imports, a subtraction item in the calculation",
+  "url": "https://www.bea.gov/news/2024/gross-domestic-product-guam-2022",
+  "source": "BEA releases",
+  "source_type": "statistics",
+  "institution": "BEA",
+  "feed_url": "https://apps.bea.gov/rss/rss.xml",
+  "published": "2024-04-15T23:00:00+00:00",
+  "collected": "2026-12-28T22:13:41.835557+00:00",
+  "pillars": [
+   "Growth"
+  ],
+  "evidence": {
+   "Growth": [
+    "GDP",
+    "Gross Domestic",
+    "exports",
+    "Imports"
+   ]
+  },
+  "countries": [
+   "US"
+  ],
+  "currencies": [
+   "USD"
+  ],
+  "industries": []
+ }
+]
