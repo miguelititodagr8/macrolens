@@ -11526,5 +11526,70 @@
   "countries": [],
   "currencies": [],
   "industries": []
+ },
+ {
+  "id": "436b29b81e5bffcd",
+  "title": "One dead and five injured after California Sikh temple shooting",
+  "summary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
+  "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2026-12-29T14:27:41+00:00",
+  "collected": "2026-12-29T16:03:55.402724+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
+ },
+ {
+  "id": "c57bf39cadc96de3",
+  "title": "How we got here: 7 moments that explain US-Cuba relations",
+  "summary": "After a US strike on Cuba, we look back at seven key moments that turned the two neighbours into enemies.",
+  "url": "https://www.bbc.co.uk/news/videos/cmkggngw9n96o",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2026-12-28T19:52:02+00:00",
+  "collected": "2026-12-29T16:03:55.402724+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
+ },
+ {
+  "id": "7706597ccd0d7c79",
+  "title": "Security Council LIVE: US attack on Cuba",
+  "summary": "An emergency meeting of the UN Security Council is underway in New York to discuss the missile attack by the United States on Cuba. In his final appearance in the Council before stepping down, the UN chief has said that the 'force of law must prevail over the law of force.'",
+  "url": "https://news.un.org/feed/view/en/story/2026/12/1169085",
+  "source": "UN News",
+  "source_type": "news",
+  "institution": "United Nations",
+  "feed_url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+  "published": "2026-12-29T12:00:00+00:00",
+  "collected": "2026-12-29T16:03:55.402724+00:00",
+  "pillars": [
+   "Geopolitics"
+  ],
+  "evidence": {
+   "Geopolitics": [
+    "missile"
+   ]
+  },
+  "countries": [
+   "US"
+  ],
+  "currencies": [
+   "USD"
+  ],
+  "industries": []
  }
 ]
