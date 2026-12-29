@@ -11591,5 +11591,195 @@
    "USD"
   ],
   "industries": []
+ },
+ {
+  "id": "3bbc8e24ac684060",
+  "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+  "summary": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+  "source": "Federal Reserve press",
+  "source_type": "central_bank",
+  "institution": "Federal Reserve",
+  "feed_url": "https://www.federalreserve.gov/feeds/press_all.xml",
+  "published": "2026-12-29T19:00:00+00:00",
+  "collected": "2026-12-29T19:15:24.654929+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "US"
+  ],
+  "currencies": [
+   "USD"
+  ],
+  "industries": []
+ },
+ {
+  "id": "b4a0b2cdd48d8bb1",
+  "title": "What They Are Saying: President Trump Orders Precision Strikes Neutralizing Direct Threat to the American Homeland",
+  "summary": "On December 28, at President Donald J. Trump’s direction, the U.S. military and U.S. Southern Command carried out precision strikes that destroyed the communist Cuban regime’s offensive drone and missile program — a direct threat just 90 miles from America’s shores. President Trump declared the stri",
+  "url": "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-orders-precision-strikes-neutralizing-direct-threat-to-the-american-homeland/",
+  "source": "White House news",
+  "source_type": "government",
+  "institution": "White House",
+  "feed_url": "https://www.whitehouse.gov/news/feed/",
+  "published": "2026-12-29T16:33:44+00:00",
+  "collected": "2026-12-29T19:15:24.654929+00:00",
+  "pillars": [
+   "Geopolitics"
+  ],
+  "evidence": {
+   "Geopolitics": [
+    "military",
+    "missile"
+   ]
+  },
+  "countries": [
+   "US"
+  ],
+  "currencies": [
+   "USD"
+  ],
+  "industries": []
+ },
+ {
+  "id": "b03b6432b5be4de0",
+  "title": "US strike on Havana in maps and images",
+  "summary": "Satellite images showed at least one building had been almost entirely destroyed.",
+  "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2026-12-29T13:34:52+00:00",
+  "collected": "2026-12-29T19:15:24.654929+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
+ },
+ {
+  "id": "92d15510894f37b6",
+  "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+  "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+  "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2026-12-29T17:54:00+00:00",
+  "collected": "2026-12-29T19:15:24.654929+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
+ },
+ {
+  "id": "007497cb2e4d32d1",
+  "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+  "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+  "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2026-12-29T18:33:55+00:00",
+  "collected": "2026-12-29T19:15:24.654929+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
+ },
+ {
+  "id": "5ac89f110f1683b5",
+  "title": "Hawaii volcano breaks record with 59th eruption since 2024",
+  "summary": "Kilauea volcano on Hawaii’s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours.",
+  "url": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2026-12-29T17:48:33+00:00",
+  "collected": "2026-12-29T19:15:24.654929+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
+ },
+ {
+  "id": "5cedb7b65d82018b",
+  "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+  "summary": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
+  "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2026-12-29T16:44:33+00:00",
+  "collected": "2026-12-29T19:15:24.654929+00:00",
+  "pillars": [
+   "Geopolitics"
+  ],
+  "evidence": {
+   "Geopolitics": [
+    "missile"
+   ]
+  },
+  "countries": [],
+  "currencies": [],
+  "industries": []
+ },
+ {
+  "id": "8519266b212a1e1a",
+  "title": "How the rivalry between the US and Cuba began",
+  "summary": "The US \"precision strike\" on Havana marks a new escalation in a rivalry that has lasted more than six decades.",
+  "url": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2026-12-29T15:02:48+00:00",
+  "collected": "2026-12-29T19:15:24.654929+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
+ },
+ {
+  "id": "784fb157d7e93626",
+  "title": "Sudan: WFP reaches fewer people as funding falls short",
+  "summary": "Funding shortfalls forced the UN World Food Programme (WFP) to slash assistance to 900,000 people in wartorn Sudan last month, including in areas at risk of famine, it said on Tuesday.",
+  "url": "https://news.un.org/feed/view/en/story/2026/12/1169086",
+  "source": "UN News",
+  "source_type": "news",
+  "institution": "United Nations",
+  "feed_url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+  "published": "2026-12-29T12:00:00+00:00",
+  "collected": "2026-12-29T19:15:24.654929+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": [
+   "Agriculture"
+  ]
  }
 ]
