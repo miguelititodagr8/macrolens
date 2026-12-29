@@ -11781,5 +11781,47 @@
   "industries": [
    "Agriculture"
   ]
+ },
+ {
+  "id": "b9ab2c5517a78d5e",
+  "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+  "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+  "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2026-12-29T20:40:58+00:00",
+  "collected": "2026-12-29T21:56:10.207648+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [
+   "China"
+  ],
+  "currencies": [
+   "CNY"
+  ],
+  "industries": []
+ },
+ {
+  "id": "608c2e068ee5f060",
+  "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+  "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+  "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2026-12-29T21:34:32+00:00",
+  "collected": "2026-12-29T21:56:10.207648+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
  }
 ]
