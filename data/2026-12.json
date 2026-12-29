@@ -11350,5 +11350,181 @@
    "NGN"
   ],
   "industries": []
+ },
+ {
+  "id": "451666ef8e30d5df",
+  "title": "Minutes of the Standards Advisory Panel - November 2026",
+  "summary": "The latest meeting of the Standards Advisory Panel (SAP)",
+  "url": "https://www.bankofengland.co.uk/minutes/2026/november/standards-advisory-panel-november-2026",
+  "source": "Bank of England news",
+  "source_type": "central_bank",
+  "institution": "Bank of England",
+  "feed_url": "https://www.bankofengland.co.uk/rss/news",
+  "published": "2026-12-29T09:52:26+00:00",
+  "collected": "2026-12-29T13:21:37.793723+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "UK"
+  ],
+  "currencies": [
+   "GBP"
+  ],
+  "industries": []
+ },
+ {
+  "id": "0563f7ad57c392bf",
+  "title": "Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
+  "summary": "Speech by Ms Christine Lagarde, President of the European Central Bank, at the Hearing of the Committee on Economic and Monetary Affairs of the European Parliament, Brussels, 30 November 2026.",
+  "url": "https://www.bis.org/speeches/20261208-hearing-committee-economic-and-monetary-affairs-european-parliament",
+  "source": "BIS central bank speeches",
+  "source_type": "central_bank",
+  "institution": "BIS",
+  "feed_url": "https://www.bis.org/doclist/cbspeeches.rss",
+  "published": "2026-12-08T00:00:00+00:00",
+  "collected": "2026-12-29T13:21:37.793723+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Euro area"
+  ],
+  "currencies": [
+   "EUR"
+  ],
+  "industries": [
+   "Banking & finance"
+  ]
+ },
+ {
+  "id": "1edfe0de4e740966",
+  "title": "MSMEs as catalysts for building a resilient and inclusive economy",
+  "summary": "Address by Mr Sanjay Malhotra, Governor of the Reserve Bank of India, at the SME Finance & Investment Summit, Mumbai, 27 November 2026.",
+  "url": "https://www.bis.org/speeches/20261208-msmes-catalysts-building-resilient-and-inclusive-economy",
+  "source": "BIS central bank speeches",
+  "source_type": "central_bank",
+  "institution": "BIS",
+  "feed_url": "https://www.bis.org/doclist/cbspeeches.rss",
+  "published": "2026-12-08T00:00:00+00:00",
+  "collected": "2026-12-29T13:21:37.793723+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": [
+   "Banking & finance"
+  ]
+ },
+ {
+  "id": "e81a7861f0c38e46",
+  "title": "Guidance: Maritime Services Ban and Oil Price Cap: licences and reporting forms",
+  "summary": "Guidance, general licences and reporting forms relating to the Maritime Services Ban and Oil Price Cap Exception.",
+  "url": "https://www.gov.uk/government/publications/russian-oil-services-ban",
+  "source": "HM Treasury",
+  "source_type": "government",
+  "institution": "HM Treasury",
+  "feed_url": "https://www.gov.uk/government/organisations/hm-treasury.atom",
+  "published": "2026-12-29T10:53:35+00:00",
+  "collected": "2026-12-29T13:21:37.793723+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [
+   "UK"
+  ],
+  "currencies": [
+   "GBP"
+  ],
+  "industries": [
+   "Energy"
+  ]
+ },
+ {
+  "id": "59adc00323b09408",
+  "title": "Guidance: OFSI General licence INT/2025/5635700",
+  "summary": "Details for OFSI General licence INT/2025/5635700, Russian Oil Exempt Projects",
+  "url": "https://www.gov.uk/government/publications/ofsi-general-licence-int20255635700",
+  "source": "HM Treasury",
+  "source_type": "government",
+  "institution": "HM Treasury",
+  "feed_url": "https://www.gov.uk/government/organisations/hm-treasury.atom",
+  "published": "2026-12-29T10:53:21+00:00",
+  "collected": "2026-12-29T13:21:37.793723+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [
+   "UK"
+  ],
+  "currencies": [
+   "GBP"
+  ],
+  "industries": [
+   "Energy"
+  ]
+ },
+ {
+  "id": "e6d1c7d7a392a117",
+  "title": "Discount retailer Poundstretcher on brink of administration",
+  "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+  "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo",
+  "source": "BBC Business",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+  "published": "2026-12-29T13:21:02+00:00",
+  "collected": "2026-12-29T13:21:37.793723+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
+ },
+ {
+  "id": "df3d58e53f049187",
+  "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+  "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
+  "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2026-12-29T11:19:52+00:00",
+  "collected": "2026-12-29T13:21:37.793723+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
+ },
+ {
+  "id": "e1908a4890550fc8",
+  "title": "Haiti: UN deputy chief calls for peace, security and early recovery",
+  "summary": "The United Nations Deputy Secretary-General has reaffirmed UN solidarity with Haiti and called for stability following a visit to the Caribbean country which continues to face a compounding security, political and humanitarian crisis.",
+  "url": "https://news.un.org/feed/view/en/story/2026/12/1169084",
+  "source": "UN News",
+  "source_type": "news",
+  "institution": "United Nations",
+  "feed_url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+  "published": "2026-12-29T12:00:00+00:00",
+  "collected": "2026-12-29T13:21:37.793723+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
  }
 ]
