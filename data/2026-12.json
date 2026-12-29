@@ -10169,5 +10169,1186 @@
   "countries": [],
   "currencies": [],
   "industries": []
+ },
+ {
+  "id": "b2c6b4f6d4100ab8",
+  "title": "Average Contract Interest Rates on Loans and Discounts (Nov.)",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-28T23:50:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {
+   "Policy": [
+    "Interest Rates"
+   ]
+  },
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": []
+ },
+ {
+  "id": "a8f9cde5374da7dc",
+  "title": "Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-27T23:50:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {
+   "Policy": [
+    "Monetary Policy"
+   ]
+  },
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": []
+ },
+ {
+  "id": "65c863a531b6bdaa",
+  "title": "Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (January-March 2027)",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-25T08:00:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": []
+ },
+ {
+  "id": "35a68b14d052bf36",
+  "title": "Liquidity Indicators in the JGB Markets (November)",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/paym/bond/ryudo.pdf",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-25T07:00:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Monetary Risk"
+  ],
+  "evidence": {
+   "Monetary Risk": [
+    "Liquidity"
+   ]
+  },
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": []
+ },
+ {
+  "id": "75869c30c0657a50",
+  "title": "Minutes of the Twenty-fifth Round of the \"Bond Market Group\" Meetings (December 7-8, 2026)",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-24T07:00:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": []
+ },
+ {
+  "id": "def381a3bd01e132",
+  "title": "Speech by Governor UEDA at the Meeting of Councillors of Keidanren (AI and Japan's Economy)",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-24T03:47:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": [
+   "Technology"
+  ]
+ },
+ {
+  "id": "21dc3742c0344398",
+  "title": "Services Producer Price Index (Nov.)",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-23T23:50:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Inflation"
+  ],
+  "evidence": {
+   "Inflation": [
+    "Producer Price",
+    "Price Index"
+   ]
+  },
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": []
+ },
+ {
+  "id": "5b2873b285c59adc",
+  "title": "Minutes of the Monetary Policy Meeting on October 29 and 30, 2026",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-22T23:50:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {
+   "Policy": [
+    "Monetary Policy"
+   ]
+  },
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": []
+ },
+ {
+  "id": "1a684e313fc56e22",
+  "title": "Results of BIS International Locational Banking Statistics and International Consolidated Banking Statistics in Japan",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/statistics/bis/ibs/index.htm",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-22T23:50:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": [
+   "Banking & finance"
+  ]
+ },
+ {
+  "id": "18734f450fd0532b",
+  "title": "Japanese Government Bonds Held by the Bank of Japan",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-22T08:00:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": [
+   "Banking & finance"
+  ]
+ },
+ {
+  "id": "de75f7dc279048ff",
+  "title": "Indicators for Core CPI",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/research/research_data/cpi/index.htm",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-22T05:00:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Inflation"
+  ],
+  "evidence": {
+   "Inflation": [
+    "CPI"
+   ]
+  },
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": []
+ },
+ {
+  "id": "90bcefe56d61962d",
+  "title": "Bank of Japan Accounts (December 20)",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-22T01:00:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": [
+   "Banking & finance"
+  ]
+ },
+ {
+  "id": "c98b0fd0af2ff3d9",
+  "title": "(Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-21T02:00:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {
+   "Policy": [
+    "Fiscal"
+   ]
+  },
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": []
+ },
+ {
+  "id": "24f41e116a079986",
+  "title": "(Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Network Centrality",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-21T02:00:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": []
+ },
+ {
+  "id": "14230af3f0936351",
+  "title": "Statistics on Securities Financing Transactions in Japan",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/statistics/bis/repo/index.htm",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-20T23:50:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": []
+ },
+ {
+  "id": "a027f83986089eda",
+  "title": "(Reference) Change in the Guideline for Money Market Operations (December 2026 MPM)",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-18T02:53:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": []
+ },
+ {
+  "id": "f521ebd83eecfd3d",
+  "title": "Developments in Real Exports and Real Imports",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/research/research_data/reri/index.htm",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-17T07:00:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Growth"
+  ],
+  "evidence": {
+   "Growth": [
+    "Exports",
+    "Imports"
+   ]
+  },
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": []
+ },
+ {
+  "id": "a62a4fb903fbc399",
+  "title": "Flow of Funds Accounts (3rd Quarter 2026, Preliminary Figures)",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/statistics/sj/sj.htm",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-16T23:50:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": []
+ },
+ {
+  "id": "57e45c1de687eea8",
+  "title": "BOJ Current Account Balances by Sector (Nov.)",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-16T08:00:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": []
+ },
+ {
+  "id": "8188c74111ad808a",
+  "title": "Tankan (Dec.): Comprehensive Data Set",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-14T23:50:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": []
+ },
+ {
+  "id": "f5f1a72b632afc90",
+  "title": "Japanese Government Bonds Held by the Bank of Japan",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-14T08:00:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": [
+   "Banking & finance"
+  ]
+ },
+ {
+  "id": "52f6b0a586a6d8b5",
+  "title": "Bank of Japan Accounts (December 10)",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-14T01:00:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": [
+   "Banking & finance"
+  ]
+ },
+ {
+  "id": "30c144a690cae750",
+  "title": "Tankan (Dec.): Summary and Outline",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-13T23:50:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": []
+ },
+ {
+  "id": "2477eb0b178b800f",
+  "title": "Semiannual Report on Currency and Monetary Control (Summary)",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-11T05:00:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": []
+ },
+ {
+  "id": "242ffe621b4dab10",
+  "title": "Basic Figures on Fails (Nov.)",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-10T07:30:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": []
+ },
+ {
+  "id": "eafaff83c4ed1935",
+  "title": "(Research Paper) IMES DPS: Estimating the Effects of Bank Lending Attitude on Corporate Credit: A Machine Learning Approach",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-10T02:00:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": [
+   "Banking & finance"
+  ]
+ },
+ {
+  "id": "0c22173455b11e2c",
+  "title": "(Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-10T02:00:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": [
+   "Banking & finance",
+   "Technology"
+  ]
+ },
+ {
+  "id": "a21893987ce63f5f",
+  "title": "Corporate Goods Price Index (Nov.)",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-09T23:50:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Inflation"
+  ],
+  "evidence": {
+   "Inflation": [
+    "Price Index"
+   ]
+  },
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": []
+ },
+ {
+  "id": "c9b24ebfda9a008e",
+  "title": "Trends in the Money Market in Japan",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/paym/market/market2612.htm",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-09T04:00:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": []
+ },
+ {
+  "id": "b58a609d7b23d47b",
+  "title": "Money Stock (Nov.)",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-08T23:50:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": []
+ },
+ {
+  "id": "ac6782fffb5a32f8",
+  "title": "Warning against Scams Using the Bank of Japan's Name",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/about/organization/notice/index.htm",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-08T01:00:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": [
+   "Banking & finance"
+  ]
+ },
+ {
+  "id": "2570f7786494d4b9",
+  "title": "Principal Figures of Financial Institutions (Nov.)",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-07T23:50:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": []
+ },
+ {
+  "id": "d32a861dfe53cadc",
+  "title": "Amounts Outstanding in the Call Money Market (Nov.)",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/statistics/market/short/call/call.xlsx",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-07T06:00:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": []
+ },
+ {
+  "id": "1a1dd3ab1595cef5",
+  "title": "Consumption Activity Index",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/research/research_data/cai/index.htm",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-07T05:00:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": []
+ },
+ {
+  "id": "7461935c8b50c761",
+  "title": "Monetary Base and the Bank of Japan's Transactions (Nov.)",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-06T23:50:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": [
+   "Banking & finance"
+  ]
+ },
+ {
+  "id": "0ea01dbbfa4359af",
+  "title": "Bank of Japan's Transactions with the Government (Nov.)",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-06T23:50:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": [
+   "Banking & finance"
+  ]
+ },
+ {
+  "id": "fcc1f4b1ffa82f37",
+  "title": "Market Operations by the Bank of Japan (Nov.)",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-06T23:50:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": [
+   "Banking & finance"
+  ]
+ },
+ {
+  "id": "3e41f57f1b46e7d5",
+  "title": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-04T07:00:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Inflation"
+  ],
+  "evidence": {
+   "Inflation": [
+    "Inflation"
+   ]
+  },
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": []
+ },
+ {
+  "id": "841d710731b7dc0a",
+  "title": "Sources of Changes in Current Account Balances (Projections for Dec.)",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/statistics/boj/fm/juqp/juqp2612.xlsx",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-02T23:50:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": []
+ },
+ {
+  "id": "6bf9f91e55e08a48",
+  "title": "Japanese Government Bonds Held by the Bank of Japan",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261130.xlsx",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-02T08:00:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": [
+   "Banking & finance"
+  ]
+ },
+ {
+  "id": "0699ebeef40aa9e4",
+  "title": "Collateral Accepted by the Bank of Japan (End of Nov.)",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-02T08:00:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": [
+   "Banking & finance"
+  ]
+ },
+ {
+  "id": "7ca1ec13689a0ced",
+  "title": "Bank of Japan Accounts (November 30)",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-02T01:00:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": [
+   "Banking & finance"
+  ]
+ },
+ {
+  "id": "40e46f90ffca6fa6",
+  "title": "Average Contract Interest Rates on Loans and Discounts (Oct.)",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2610.pdf",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-01T23:50:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {
+   "Policy": [
+    "Interest Rates"
+   ]
+  },
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": []
+ },
+ {
+  "id": "102ab7832e0cccde",
+  "title": "Monetary Base (Nov.)",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/statistics/boj/other/mb/mb.htm",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-01T23:50:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": []
+ },
+ {
+  "id": "339d6b66d265861e",
+  "title": "Bond Market Survey (November 2026)",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/paym/bond/bond_list/bond2611.pdf",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-01T07:00:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": []
+ },
+ {
+  "id": "052f4ed3163bdd6c",
+  "title": "Renewal of Bilateral Swap Arrangement between Japan and Korea",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/intl_finance/cooperate/coop261201a.pdf",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-01T05:00:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": []
+ },
+ {
+  "id": "54307e455d8fefd3",
+  "title": "Sources of Changes in Current Account Balances and Market Operations (Nov.)",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/statistics/boj/fm/juqf/juqf11.xlsx",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-01T04:00:00+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": []
+ },
+ {
+  "id": "9d3aab5b12a59937",
+  "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+  "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
+  "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2026-12-29T09:13:04+00:00",
+  "collected": "2026-12-29T10:07:57.978166+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [
+   "Nigeria"
+  ],
+  "currencies": [
+   "NGN"
+  ],
+  "industries": []
  }
 ]
