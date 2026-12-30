@@ -11884,5 +11884,110 @@
   "countries": [],
   "currencies": [],
   "industries": []
+ },
+ {
+  "id": "1dc5d75277c1750e",
+  "title": "Payment and Settlement Statistics (Nov.)",
+  "summary": "",
+  "url": "http://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2611.pdf",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-30T02:00:00+00:00",
+  "collected": "2026-12-30T04:13:19.434587+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": []
+ },
+ {
+  "id": "9c32e781adf6d172",
+  "title": "Google says cutting-edge AI code stolen in Christmas hack",
+  "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+  "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+  "source": "BBC Business",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+  "published": "2026-12-30T03:43:45+00:00",
+  "collected": "2026-12-30T04:13:19.434587+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": [
+   "Technology"
+  ]
+ },
+ {
+  "id": "23286d214b98a1a0",
+  "title": "India's biggest corporate feuds that went public in 2026",
+  "summary": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+  "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o",
+  "source": "BBC Business",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+  "published": "2026-12-30T01:40:10+00:00",
+  "collected": "2026-12-30T04:13:19.434587+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
+ },
+ {
+  "id": "54f2d36490b6bbaf",
+  "title": "Cuba backlash puts distance between US and European allies",
+  "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+  "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2026-12-30T01:33:11+00:00",
+  "collected": "2026-12-30T04:13:19.434587+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
+ },
+ {
+  "id": "09751f324e9d4c0b",
+  "title": "'Rig and die': Nigeria's controversial campaign against voter fraud",
+  "summary": "A slogan aimed at warning about possible vote-rigging could instead be interpreted as a threat.",
+  "url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2026-12-30T03:31:51+00:00",
+  "collected": "2026-12-30T04:13:19.434587+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [
+   "Nigeria"
+  ],
+  "currencies": [
+   "NGN"
+  ],
+  "industries": []
  }
 ]
