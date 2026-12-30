@@ -12220,5 +12220,213 @@
   "countries": [],
   "currencies": [],
   "industries": []
+ },
+ {
+  "id": "6e3764e0449af516",
+  "title": "Payment and Settlement Statistics (Nov.)",
+  "summary": "",
+  "url": "https://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2611.pdf",
+  "source": "Bank of Japan",
+  "source_type": "central_bank",
+  "institution": "Bank of Japan",
+  "feed_url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+  "published": "2026-12-30T02:00:00+00:00",
+  "collected": "2026-12-30T16:04:05.829688+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Japan"
+  ],
+  "currencies": [
+   "JPY"
+  ],
+  "industries": []
+ },
+ {
+  "id": "5561ae5b2db79e0c",
+  "title": "Latin American Leaders Rally Behind President Trump’s Decisive Strike on Cuba",
+  "summary": "Tonight, President Donald J. Trump convened the leaders of the Shield of the Americas, where partners across the hemisphere voiced strong support for his decisive precision strikes that destroyed the Communist Cuban regime’s offensive drone and missile program just 90 miles from American shores. Lea",
+  "url": "https://www.whitehouse.gov/releases/2026/12/latin-american-leaders-rally-behind-president-trumps-decisive-strike-on-cuba/",
+  "source": "White House news",
+  "source_type": "government",
+  "institution": "White House",
+  "feed_url": "https://www.whitehouse.gov/news/feed/",
+  "published": "2026-12-30T04:30:00+00:00",
+  "collected": "2026-12-30T16:04:05.829688+00:00",
+  "pillars": [
+   "Geopolitics"
+  ],
+  "evidence": {
+   "Geopolitics": [
+    "missile"
+   ]
+  },
+  "countries": [
+   "US"
+  ],
+  "currencies": [
+   "USD"
+  ],
+  "industries": []
+ },
+ {
+  "id": "0e090af50ffdc63e",
+  "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+  "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+  "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo",
+  "source": "BBC Business",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+  "published": "2026-12-30T15:10:12+00:00",
+  "collected": "2026-12-30T16:04:05.829688+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
+ },
+ {
+  "id": "ef8a9aa3bfc1d2d2",
+  "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+  "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+  "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo",
+  "source": "BBC Business",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+  "published": "2026-12-30T15:32:19+00:00",
+  "collected": "2026-12-30T16:04:05.829688+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": [
+   "Technology"
+  ]
+ },
+ {
+  "id": "62af7c25efa9ae80",
+  "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+  "summary": "The latest attacks have drawn condemnation from countries around the world.",
+  "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2026-12-30T15:35:16+00:00",
+  "collected": "2026-12-30T16:04:05.829688+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
+ },
+ {
+  "id": "7ed110e99073b983",
+  "title": "New Dune film to be released in China despite cancellation of premiere",
+  "summary": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.",
+  "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2026-12-30T12:51:21+00:00",
+  "collected": "2026-12-30T16:04:05.829688+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [
+   "China"
+  ],
+  "currencies": [
+   "CNY"
+  ],
+  "industries": []
+ },
+ {
+  "id": "67c9dbc8d3fc8e38",
+  "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
+  "summary": "Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital.",
+  "url": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2026-12-30T13:02:34+00:00",
+  "collected": "2026-12-30T16:04:05.829688+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
+ },
+ {
+  "id": "0057ef84423c92ef",
+  "title": "UN agencies assist 240 people rescued off southern Thailand amid trafficking concerns",
+  "summary": "Some 240 people who were recently found on several islands off southern Thailand amid concerns that some may have been trafficked are receiving support from two UN agencies.",
+  "url": "https://news.un.org/feed/view/en/story/2026/12/1169089",
+  "source": "UN News",
+  "source_type": "news",
+  "institution": "United Nations",
+  "feed_url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+  "published": "2026-12-30T12:00:00+00:00",
+  "collected": "2026-12-30T16:04:05.829688+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
+ },
+ {
+  "id": "38b3bde889806717",
+  "title": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
+  "summary": "The United Nations will continue to support Lebanon after the upcoming departure of its decades-long peacekeeping mission there, a senior official with the world body said in an end of year message.",
+  "url": "https://news.un.org/feed/view/en/story/2026/12/1169088",
+  "source": "UN News",
+  "source_type": "news",
+  "institution": "United Nations",
+  "feed_url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+  "published": "2026-12-30T12:00:00+00:00",
+  "collected": "2026-12-30T16:04:05.829688+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
+ },
+ {
+  "id": "875877349a0c0e88",
+  "title": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
+  "summary": "The number of people displaced across Yemen since the beginning of August has risen to more than 450,000, an increase of over 53,000 in the past three weeks, according to the UN migration agency (IOM).",
+  "url": "https://news.un.org/feed/view/en/story/2026/12/1169087",
+  "source": "UN News",
+  "source_type": "news",
+  "institution": "United Nations",
+  "feed_url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+  "published": "2026-12-29T12:00:00+00:00",
+  "collected": "2026-12-30T16:04:05.829688+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
  }
 ]
