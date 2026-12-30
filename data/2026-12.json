@@ -11823,5 +11823,66 @@
   "countries": [],
   "currencies": [],
   "industries": []
+ },
+ {
+  "id": "a638b1772ce3589d",
+  "title": "White House Christmas 2026: Volunteer Decorators and Performers",
+  "summary": "First Lady Melania Trump and President Donald J. Trump continued the beloved annual tradition of welcoming volunteers from across the nation to the White House to help bring White House Christmas 2026: America in Bloom to life through festive décor and performances. Communities nationwide are celebr",
+  "url": "https://www.whitehouse.gov/briefings-statements/2026/12/white-house-christmas-2026-volunteer-decorators-and-performers/",
+  "source": "White House news",
+  "source_type": "government",
+  "institution": "White House",
+  "feed_url": "https://www.whitehouse.gov/news/feed/",
+  "published": "2026-12-29T22:41:35+00:00",
+  "collected": "2026-12-30T01:24:54.655013+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [
+   "US"
+  ],
+  "currencies": [
+   "USD"
+  ],
+  "industries": []
+ },
+ {
+  "id": "947e0ad768b523f7",
+  "title": "Adoption rights campaigner Philomena Lee dies aged 93",
+  "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena.",
+  "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2026-12-30T00:47:02+00:00",
+  "collected": "2026-12-30T01:24:54.655013+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
+ },
+ {
+  "id": "bffe3366eb39263c",
+  "title": "The end of the world? Why some experts are worried - and others aren't",
+  "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
+  "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2026-12-30T01:03:49+00:00",
+  "collected": "2026-12-30T01:24:54.655013+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
  }
 ]
