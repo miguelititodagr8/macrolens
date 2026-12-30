@@ -12428,5 +12428,181 @@
   "countries": [],
   "currencies": [],
   "industries": []
+ },
+ {
+  "id": "8fae97a2f64f62a7",
+  "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+  "summary": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+  "source": "Federal Reserve press",
+  "source_type": "central_bank",
+  "institution": "Federal Reserve",
+  "feed_url": "https://www.federalreserve.gov/feeds/press_all.xml",
+  "published": "2026-12-30T19:00:00+00:00",
+  "collected": "2026-12-30T19:12:48.343448+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "US"
+  ],
+  "currencies": [
+   "USD"
+  ],
+  "industries": []
+ },
+ {
+  "id": "3c87ab44cdbd689c",
+  "title": "Joint Declaration by the Shield of the Americas on Cuba",
+  "summary": "We, the Heads of State and Government of the countries participating in the Shield of the Americas, recognize the security concerns expressed by the United States regarding the reported development of drone and missile capabilities in Cuba. We reaffirm our shared commitment to addressing threats to ",
+  "url": "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/",
+  "source": "White House news",
+  "source_type": "government",
+  "institution": "White House",
+  "feed_url": "https://www.whitehouse.gov/news/feed/",
+  "published": "2026-12-30T18:18:17+00:00",
+  "collected": "2026-12-30T19:12:48.343448+00:00",
+  "pillars": [
+   "Geopolitics"
+  ],
+  "evidence": {
+   "Geopolitics": [
+    "missile"
+   ]
+  },
+  "countries": [
+   "US"
+  ],
+  "currencies": [
+   "USD"
+  ],
+  "industries": []
+ },
+ {
+  "id": "ed68d4c26705d602",
+  "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+  "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+  "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2026-12-30T16:12:12+00:00",
+  "collected": "2026-12-30T19:12:48.343448+00:00",
+  "pillars": [
+   "Geopolitics"
+  ],
+  "evidence": {
+   "Geopolitics": [
+    "military"
+   ]
+  },
+  "countries": [],
+  "currencies": [],
+  "industries": []
+ },
+ {
+  "id": "bb21cba0aeb0a338",
+  "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+  "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+  "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2026-12-30T18:49:24+00:00",
+  "collected": "2026-12-30T19:12:48.343448+00:00",
+  "pillars": [
+   "Geopolitics"
+  ],
+  "evidence": {
+   "Geopolitics": [
+    "election"
+   ]
+  },
+  "countries": [],
+  "currencies": [],
+  "industries": []
+ },
+ {
+  "id": "2683f407a23943c2",
+  "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+  "summary": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
+  "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2026-12-30T18:09:22+00:00",
+  "collected": "2026-12-30T19:12:48.343448+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
+ },
+ {
+  "id": "fd4cbb07c8b8900e",
+  "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+  "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+  "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2026-12-30T18:02:06+00:00",
+  "collected": "2026-12-30T19:12:48.343448+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
+ },
+ {
+  "id": "a290a4f1d9ac8bde",
+  "title": "Ukrainians hope for respite ahead of new year ceasefire",
+  "summary": "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.",
+  "url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2026-12-30T18:33:47+00:00",
+  "collected": "2026-12-30T19:12:48.343448+00:00",
+  "pillars": [
+   "Geopolitics"
+  ],
+  "evidence": {
+   "Geopolitics": [
+    "ceasefire"
+   ]
+  },
+  "countries": [],
+  "currencies": [],
+  "industries": []
+ },
+ {
+  "id": "9ae06493018643c7",
+  "title": "Car leaves path of destruction in Colorado craft store crash",
+  "summary": "Local police released footage showing the vehicle inside the damaged store.",
+  "url": "https://www.bbc.co.uk/news/videos/c8vggpkve47yo",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2026-12-30T17:22:24+00:00",
+  "collected": "2026-12-30T19:12:48.343448+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
  }
 ]
