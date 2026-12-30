@@ -12094,5 +12094,24 @@
   "countries": [],
   "currencies": [],
   "industries": []
+ },
+ {
+  "id": "fba38b8355cb03ae",
+  "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+  "summary": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
+  "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2026-12-30T08:25:19+00:00",
+  "collected": "2026-12-30T10:03:20.992835+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
  }
 ]
