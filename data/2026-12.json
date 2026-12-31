@@ -13238,5 +13238,106 @@
   "countries": [],
   "currencies": [],
   "industries": []
+ },
+ {
+  "id": "bec50eb79ae4b863",
+  "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+  "summary": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
+  "url": "https://www.bbc.co.uk/news/articles/cvj66889373do",
+  "source": "BBC Business",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+  "published": "2026-12-31T12:06:55+00:00",
+  "collected": "2026-12-31T13:16:20.880568+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
+ },
+ {
+  "id": "2e1d5bd27bfe0d72",
+  "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+  "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+  "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2026-12-31T12:33:17+00:00",
+  "collected": "2026-12-31T13:16:20.880568+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": [
+   "Energy"
+  ]
+ },
+ {
+  "id": "4586bbef2bbfa92b",
+  "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+  "summary": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
+  "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2026-12-31T10:11:44+00:00",
+  "collected": "2026-12-31T13:16:20.880568+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [
+   "UK"
+  ],
+  "currencies": [
+   "GBP"
+  ],
+  "industries": []
+ },
+ {
+  "id": "df5e9f4d1fed7395",
+  "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+  "summary": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
+  "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2026-12-31T11:08:35+00:00",
+  "collected": "2026-12-31T13:16:20.880568+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
+ },
+ {
+  "id": "6ea5a0301bd2f12d",
+  "title": "Refugee and migrant deaths at sea rise despite fewer crossings",
+  "summary": "At least 4,400 refugees and migrants were reported dead or missing across six major maritime routes this year, equivalent to almost 90 people a week, the UN refugee agency, UNHCR, said in a fresh call for action to save lives at sea.",
+  "url": "https://news.un.org/feed/view/en/story/2026/12/1169092",
+  "source": "UN News",
+  "source_type": "news",
+  "institution": "United Nations",
+  "feed_url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+  "published": "2026-12-31T12:00:00+00:00",
+  "collected": "2026-12-31T13:16:20.880568+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
  }
 ]
