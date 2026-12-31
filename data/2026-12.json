@@ -12999,5 +12999,244 @@
   "countries": [],
   "currencies": [],
   "industries": []
+ },
+ {
+  "id": "f25a5b50b7123551",
+  "title": "Regulatory perspectives on agentic banking, commerce and the new payments stack",
+  "summary": "Opening remarks by Mr Brian Langrin, Governor of the Bank of Jamaica, for the panel at the TBRX 2026, Green Island, 4 December 2026.",
+  "url": "https://www.bis.org/speeches/20261231-regulatory-perspectives-agentic-banking-commerce-and-new-payments-stack",
+  "source": "BIS central bank speeches",
+  "source_type": "central_bank",
+  "institution": "BIS",
+  "feed_url": "https://www.bis.org/doclist/cbspeeches.rss",
+  "published": "2026-12-31T00:00:00+00:00",
+  "collected": "2026-12-31T10:04:19.372567+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": [
+   "Banking & finance"
+  ]
+ },
+ {
+  "id": "4f8fe12bb4638c46",
+  "title": "The economist serving the policymaker",
+  "summary": "Speech by Ms Agnès Bénassy-Quéré, Second Deputy Governor of the Bank of France, at the CEPR (Centre for Economic Policy Research) Paris Symposium, Paris, 4 December 2026.",
+  "url": "https://www.bis.org/speeches/20261231-economist-serving-policymaker",
+  "source": "BIS central bank speeches",
+  "source_type": "central_bank",
+  "institution": "BIS",
+  "feed_url": "https://www.bis.org/doclist/cbspeeches.rss",
+  "published": "2026-12-31T00:00:00+00:00",
+  "collected": "2026-12-31T10:04:19.372567+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "Euro area"
+  ],
+  "currencies": [
+   "EUR"
+  ],
+  "industries": [
+   "Banking & finance"
+  ]
+ },
+ {
+  "id": "41307b6068bf28c8",
+  "title": "Cross currents in the US economy and outlook for monetary policy",
+  "summary": "Speech by Ms Michelle W Bowman, Vice Chair for Supervision of the Board of Governors of the Federal Reserve System, at the Yale CEO Summit \"Balancing innovation with ideals and integrity: evolution and revolution with lessons from legacies\", hosted by the Chief Executive Leadership Institute, Yale S",
+  "url": "https://www.bis.org/speeches/20261231-cross-currents-us-economy-and-outlook-monetary-policy",
+  "source": "BIS central bank speeches",
+  "source_type": "central_bank",
+  "institution": "BIS",
+  "feed_url": "https://www.bis.org/doclist/cbspeeches.rss",
+  "published": "2026-12-31T00:00:00+00:00",
+  "collected": "2026-12-31T10:04:19.372567+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {
+   "Policy": [
+    "monetary policy"
+   ]
+  },
+  "countries": [
+   "US"
+  ],
+  "currencies": [
+   "USD"
+  ],
+  "industries": []
+ },
+ {
+  "id": "b4a803d94dcfdd83",
+  "title": "Opening remarks - Policy Roundtable “A discussion with federal and state financial regulators and industry leaders”",
+  "summary": "Opening remarks by Ms Michelle W Bowman, Vice Chair for Supervision of the Board of Governors of the Federal Reserve System, at the Policy Roundtable “A discussion with federal and state financial regulators and industry leaders”, Little Rock, Arkansas, 18 December 2026.",
+  "url": "https://www.bis.org/speeches/20261231-opening-remarks-policy-roundtable-discussion-federal-and-state-financial-regulators-and-industry-leaders",
+  "source": "BIS central bank speeches",
+  "source_type": "central_bank",
+  "institution": "BIS",
+  "feed_url": "https://www.bis.org/doclist/cbspeeches.rss",
+  "published": "2026-12-31T00:00:00+00:00",
+  "collected": "2026-12-31T10:04:19.372567+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [
+   "US"
+  ],
+  "currencies": [
+   "USD"
+  ],
+  "industries": []
+ },
+ {
+  "id": "ec6ab19cfc551d80",
+  "title": "Opening remarks - Economics Winter Workshop",
+  "summary": "Opening remarks by Mr Gabriel Makhlouf, Governor of the Central Bank of Ireland, at the Central Bank of Ireland's Economics Winter Workshop, Dublin, 21 December 2026.",
+  "url": "https://www.bis.org/speeches/20261231-opening-remarks-economics-winter-workshop",
+  "source": "BIS central bank speeches",
+  "source_type": "central_bank",
+  "institution": "BIS",
+  "feed_url": "https://www.bis.org/doclist/cbspeeches.rss",
+  "published": "2026-12-31T00:00:00+00:00",
+  "collected": "2026-12-31T10:04:19.372567+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": [
+   "Banking & finance"
+  ]
+ },
+ {
+  "id": "86ce54f6f341b233",
+  "title": "National Bank of Ukraine press briefing - monetary policy decisions",
+  "summary": "Speech by Mr Andriy Pyshnyy, Governor of the National Bank of Ukraine, at a press briefing on monetary policy decisions, Kyiv, 17 December 2026.",
+  "url": "https://www.bis.org/speeches/20261218-national-bank-ukraine-press-briefing-monetary-policy-decisions",
+  "source": "BIS central bank speeches",
+  "source_type": "central_bank",
+  "institution": "BIS",
+  "feed_url": "https://www.bis.org/doclist/cbspeeches.rss",
+  "published": "2026-12-18T00:00:00+00:00",
+  "collected": "2026-12-31T10:04:19.372567+00:00",
+  "pillars": [
+   "Policy"
+  ],
+  "evidence": {
+   "Policy": [
+    "monetary policy"
+   ]
+  },
+  "countries": [],
+  "currencies": [],
+  "industries": [
+   "Banking & finance"
+  ]
+ },
+ {
+  "id": "202e557552efa64c",
+  "title": "Household energy bills forecast to fall in spring - but by just 1%",
+  "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
+  "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo",
+  "source": "BBC Business",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+  "published": "2026-12-31T09:21:59+00:00",
+  "collected": "2026-12-31T10:04:19.372567+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": [
+   "Energy"
+  ]
+ },
+ {
+  "id": "cf2044fca7f1f62a",
+  "title": "Bet365 boss gets £276m payout but profits fall",
+  "summary": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
+  "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo",
+  "source": "BBC Business",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+  "published": "2026-12-31T08:11:04+00:00",
+  "collected": "2026-12-31T10:04:19.372567+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
+ },
+ {
+  "id": "a08fc77b25e88c19",
+  "title": "Dozens feared dead after avalanche buries Kashmir village",
+  "summary": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
+  "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2026-12-31T09:34:08+00:00",
+  "collected": "2026-12-31T10:04:19.372567+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
+ },
+ {
+  "id": "da08ee6e448bd1d3",
+  "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+  "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+  "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2026-12-31T08:35:33+00:00",
+  "collected": "2026-12-31T10:04:19.372567+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
+ },
+ {
+  "id": "33c0933a76bba5a7",
+  "title": "Former Liberia vice-president ordered back to prison over drug charges",
+  "summary": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
+  "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2026-12-31T06:48:52+00:00",
+  "collected": "2026-12-31T10:04:19.372567+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
  }
 ]
