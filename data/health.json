@@ -1,6 +1,6 @@
 {
- "run": "2026-12-31T04:11:41.795774+00:00",
- "new": 7,
+ "run": "2026-12-31T07:33:19.262738+00:00",
+ "new": 2,
  "sources": [
   {
    "source": "Federal Reserve press",
@@ -107,7 +107,7 @@
   {
    "source": "BBC World",
    "ok": true,
-   "items": 27,
+   "items": 28,
    "error": ""
   },
   {
