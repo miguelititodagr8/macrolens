@@ -12673,5 +12673,110 @@
   "countries": [],
   "currencies": [],
   "industries": []
+ },
+ {
+  "id": "bf423dd92444b187",
+  "title": "President Trump Signed 65 Congressional Bills Into Law",
+  "summary": "The President signed into law: H.R. 197, the “Lake Winnibigoshish Land Exchange Act of 2025,” which directs the equal value exchange of specified Federal Land located in the Chippewa National Forest, in Minnesota; H.R. 255, which names the Department of Veterans Affairs community-based outpatient cl",
+  "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/",
+  "source": "White House news",
+  "source_type": "government",
+  "institution": "White House",
+  "feed_url": "https://www.whitehouse.gov/news/feed/",
+  "published": "2026-12-30T22:56:31+00:00",
+  "collected": "2026-12-31T01:21:36.377189+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [
+   "US"
+  ],
+  "currencies": [
+   "USD"
+  ],
+  "industries": []
+ },
+ {
+  "id": "69001daaf0cd9bb8",
+  "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+  "summary": "Questions are being raised about Britain's energy security and the system's increasing cost.",
+  "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo",
+  "source": "BBC Business",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+  "published": "2026-12-31T00:07:05+00:00",
+  "collected": "2026-12-31T01:21:36.377189+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [
+   "UK"
+  ],
+  "currencies": [
+   "GBP"
+  ],
+  "industries": [
+   "Energy"
+  ]
+ },
+ {
+  "id": "da35916500da31d1",
+  "title": "Watch: On the ground in Cuba after US strikes",
+  "summary": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
+  "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2026-12-30T19:59:03+00:00",
+  "collected": "2026-12-31T01:21:36.377189+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
+ },
+ {
+  "id": "bd68028e052fa6c0",
+  "title": "The 'quiet' Indian films that made a mark in 2026",
+  "summary": "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
+  "url": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2026-12-30T23:17:53+00:00",
+  "collected": "2026-12-31T01:21:36.377189+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
+ },
+ {
+  "id": "47aa49cbd5026fc7",
+  "title": "Ebola outbreak surpasses 14,000 cases and 7,000 deaths in DR Congo",
+  "summary": "More than 14,000 confirmed Ebola cases and 7,184 deaths have been recorded across eight provinces of the Democratic Republic of the Congo (DRC) since the latest outbreak of the virus according to the Congolese health authorities.",
+  "url": "https://news.un.org/feed/view/en/story/2026/12/1169090",
+  "source": "UN News",
+  "source_type": "news",
+  "institution": "United Nations",
+  "feed_url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+  "published": "2026-12-30T12:00:00+00:00",
+  "collected": "2026-12-31T01:21:36.377189+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
  }
 ]
