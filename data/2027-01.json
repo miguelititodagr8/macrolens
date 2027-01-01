@@ -366,5 +366,93 @@
   "countries": [],
   "currencies": [],
   "industries": []
+ },
+ {
+  "id": "9618013d92abc109",
+  "title": "ICYMI: New Poll Shows Overwhelming Support for President Trump’s Strike to Stop Communist Cuba’s Weapons Threat",
+  "summary": "A new national poll finds broad bipartisan support for President Donald J. Trump’s efforts to stop the communist Cuban regime from developing offensive weapons that threaten the American homeland. The poll found: The findings underscore the importance of President Trump’s decisive leadership in conf",
+  "url": "https://www.whitehouse.gov/releases/2027/01/icymi-new-poll-shows-overwhelming-support-for-president-trumps-strike-to-stop-communist-cubas-weapons-threat/",
+  "source": "White House news",
+  "source_type": "government",
+  "institution": "White House",
+  "feed_url": "https://www.whitehouse.gov/news/feed/",
+  "published": "2027-01-01T17:47:47+00:00",
+  "collected": "2027-01-01T19:07:08.606392+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [
+   "US"
+  ],
+  "currencies": [
+   "USD"
+  ],
+  "industries": []
+ },
+ {
+  "id": "7714b965e21bb8a6",
+  "title": "Inside Havana shipyard targeted by US strikes",
+  "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+  "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2027-01-01T17:12:38+00:00",
+  "collected": "2027-01-01T19:07:08.606392+00:00",
+  "pillars": [
+   "Geopolitics"
+  ],
+  "evidence": {
+   "Geopolitics": [
+    "military"
+   ]
+  },
+  "countries": [],
+  "currencies": [],
+  "industries": []
+ },
+ {
+  "id": "533e36f9e051c8cc",
+  "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+  "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+  "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2027-01-01T18:18:02+00:00",
+  "collected": "2027-01-01T19:07:08.606392+00:00",
+  "pillars": [
+   "Geopolitics"
+  ],
+  "evidence": {
+   "Geopolitics": [
+    "military"
+   ]
+  },
+  "countries": [],
+  "currencies": [],
+  "industries": []
+ },
+ {
+  "id": "f5626b0be85658ff",
+  "title": "Truck explosion in New York City injures at least three",
+  "summary": "The blast happened in the East Village nighbourhood at midday and could be heard blocks away.",
+  "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2027-01-01T17:52:19+00:00",
+  "collected": "2027-01-01T19:07:08.606392+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
  }
 ]
