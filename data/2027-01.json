@@ -454,5 +454,47 @@
   "countries": [],
   "currencies": [],
   "industries": []
+ },
+ {
+  "id": "cd2e8374127ef3b1",
+  "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+  "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+  "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2027-01-01T20:52:08+00:00",
+  "collected": "2027-01-01T21:50:59.595455+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [
+   "UK"
+  ],
+  "currencies": [
+   "GBP"
+  ],
+  "industries": []
+ },
+ {
+  "id": "d431bb9937ef4d50",
+  "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+  "summary": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+  "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2027-01-01T19:52:32+00:00",
+  "collected": "2027-01-01T21:50:59.595455+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
  }
 ]
