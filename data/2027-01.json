@@ -57,5 +57,104 @@
   "countries": [],
   "currencies": [],
   "industries": []
+ },
+ {
+  "id": "d7c39d6dae4b3b3a",
+  "title": "Will I get the £100 energy payment and when will I receive it?",
+  "summary": "Here is what you need to know about the payment that millions will receive from January.",
+  "url": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o",
+  "source": "BBC Business",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+  "published": "2027-01-01T01:36:19+00:00",
+  "collected": "2027-01-01T04:14:32.478449+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": [
+   "Energy"
+  ]
+ },
+ {
+  "id": "95abd8a1869bac7d",
+  "title": "Four things to consider as energy prices soar",
+  "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+  "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o",
+  "source": "BBC Business",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+  "published": "2027-01-01T01:34:37+00:00",
+  "collected": "2027-01-01T04:14:32.478449+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": [
+   "Energy"
+  ]
+ },
+ {
+  "id": "87296f79a4293fed",
+  "title": "At least 60 dead after avalanche buries Kashmir village",
+  "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+  "url": "https://www.bbc.co.uk/news/articles/cw0778394981o",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2027-01-01T01:43:18+00:00",
+  "collected": "2027-01-01T04:14:32.478449+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
+ },
+ {
+  "id": "4dc60b23c982852c",
+  "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+  "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+  "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2027-01-01T02:52:11+00:00",
+  "collected": "2027-01-01T04:14:32.478449+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
+ },
+ {
+  "id": "8f00ef60f6e5ce28",
+  "title": "South Africans turn to drones to help tackle sky-high crime rate",
+  "summary": "South Africa has one of the world's crime rates - now security firms are taking to the skies to try and curb it.",
+  "url": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2027-01-01T00:38:44+00:00",
+  "collected": "2027-01-01T04:14:32.478449+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
  }
 ]
