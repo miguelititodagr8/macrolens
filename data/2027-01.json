@@ -196,5 +196,24 @@
   "industries": [
    "Energy"
   ]
+ },
+ {
+  "id": "afa14082d41d0a0c",
+  "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+  "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+  "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2027-01-01T06:13:43+00:00",
+  "collected": "2027-01-01T10:03:37.682627+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
  }
 ]

@@ -1,6 +1,6 @@
 {
- "run": "2027-01-01T07:34:22.169318+00:00",
- "new": 2,
+ "run": "2027-01-01T10:03:37.682627+00:00",
+ "new": 1,
  "sources": [
   {
    "source": "Federal Reserve press",
@@ -29,7 +29,7 @@
   {
    "source": "Bank of Japan",
    "ok": true,
-   "items": 48,
+   "items": 47,
    "error": ""
   },
   {
@@ -112,9 +112,9 @@
   },
   {
    "source": "UN News",
-   "ok": true,
-   "items": 30,
-   "error": ""
+   "ok": false,
+   "items": 0,
+   "error": "not well-formed (invalid token): line 1, column 0"
   }
  ]
 }
