@@ -1,6 +1,6 @@
 {
- "run": "2027-01-01T13:15:57.251247+00:00",
- "new": 4,
+ "run": "2027-01-01T16:01:32.644900+00:00",
+ "new": 3,
  "sources": [
   {
    "source": "Federal Reserve press",
@@ -107,14 +107,14 @@
   {
    "source": "BBC World",
    "ok": true,
-   "items": 38,
+   "items": 41,
    "error": ""
   },
   {
    "source": "UN News",
-   "ok": false,
-   "items": 0,
-   "error": "not well-formed (invalid token): line 1, column 0"
+   "ok": true,
+   "items": 30,
+   "error": ""
   }
  ]
 }
