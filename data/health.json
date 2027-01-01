@@ -1,6 +1,6 @@
 {
- "run": "2027-01-01T04:14:32.478449+00:00",
- "new": 5,
+ "run": "2027-01-01T07:34:22.169318+00:00",
+ "new": 2,
  "sources": [
   {
    "source": "Federal Reserve press",
@@ -101,7 +101,7 @@
   {
    "source": "BBC Business",
    "ok": true,
-   "items": 49,
+   "items": 51,
    "error": ""
   },
   {
