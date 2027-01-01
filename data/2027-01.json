@@ -1,0 +1,61 @@
+[
+ {
+  "id": "ca4f91ef595fbc6a",
+  "title": "Businesses must now make it easier to cancel an unwanted subscription - here's how",
+  "summary": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
+  "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo",
+  "source": "BBC Business",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+  "published": "2027-01-01T00:15:13+00:00",
+  "collected": "2027-01-01T01:29:23.968381+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
+ },
+ {
+  "id": "48c9ef69301179f7",
+  "title": "Energy bills rise for millions as new price cap kicks in",
+  "summary": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
+  "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo",
+  "source": "BBC Business",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+  "published": "2027-01-01T00:03:35+00:00",
+  "collected": "2027-01-01T01:29:23.968381+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": [
+   "Energy"
+  ]
+ },
+ {
+  "id": "54d0bb1d53008028",
+  "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+  "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+  "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2027-01-01T01:08:55+00:00",
+  "collected": "2027-01-01T01:29:23.968381+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
+ }
+]

@@ -13680,5 +13680,102 @@
   "countries": [],
   "currencies": [],
   "industries": []
+ },
+ {
+  "id": "024928ec8de9d473",
+  "title": "Investigation and Enforcement of the Communist Control Act Against Persons and Organizations Involved with the Communist Cuban Regime",
+  "summary": "MEMORANDUM FOR THE ATTORNEY GENERAL THE SECRETARY OF STATE THE DIRECTOR OF NATIONAL INTELLIGENCE THE ASSISTANT TO THE PRESIDENT FOR NATIONAL SECURITY AFFAIRS THE DIRECTOR OF THE CENTRAL INTELLIGENCE AGENCY SUBJECT: Investigation and Enforcement of the Communist Control Act Against Persons and Organi",
+  "url": "https://www.whitehouse.gov/presidential-actions/2026/12/investigation-and-enforcement-of-the-communist-control-act-against-persons-and-organizations-involved-with-the-communist-cuban-regime/",
+  "source": "White House news",
+  "source_type": "government",
+  "institution": "White House",
+  "feed_url": "https://www.whitehouse.gov/news/feed/",
+  "published": "2026-12-31T22:00:24+00:00",
+  "collected": "2027-01-01T01:29:23.968381+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [
+   "US"
+  ],
+  "currencies": [
+   "USD"
+  ],
+  "industries": []
+ },
+ {
+  "id": "6b68004cc3af767d",
+  "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+  "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+  "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2026-12-31T23:49:15+00:00",
+  "collected": "2027-01-01T01:29:23.968381+00:00",
+  "pillars": [
+   "Policy",
+   "Geopolitics"
+  ],
+  "evidence": {
+   "Policy": [
+    "tariffs"
+   ],
+   "Geopolitics": [
+    "war",
+    "trade war"
+   ]
+  },
+  "countries": [
+   "US",
+   "Canada",
+   "China"
+  ],
+  "currencies": [
+   "USD",
+   "CAD",
+   "CNY"
+  ],
+  "industries": []
+ },
+ {
+  "id": "24a5af370e917374",
+  "title": "Trump says US working to get stranded Americans out of Cuba",
+  "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+  "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2026-12-31T21:46:27+00:00",
+  "collected": "2027-01-01T01:29:23.968381+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
+ },
+ {
+  "id": "e1842ab124905e89",
+  "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
+  "summary": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027.",
+  "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2026-12-31T22:01:34+00:00",
+  "collected": "2027-01-01T01:29:23.968381+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
  }
 ]
