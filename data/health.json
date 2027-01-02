@@ -1,6 +1,6 @@
 {
- "run": "2027-01-02T04:03:40.252024+00:00",
- "new": 0,
+ "run": "2027-01-02T07:18:02.525967+00:00",
+ "new": 6,
  "sources": [
   {
    "source": "Federal Reserve press",
@@ -29,7 +29,7 @@
   {
    "source": "Bank of Japan",
    "ok": true,
-   "items": 46,
+   "items": 44,
    "error": ""
   },
   {

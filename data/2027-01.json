@@ -515,5 +515,144 @@
   "countries": [],
   "currencies": [],
   "industries": []
+ },
+ {
+  "id": "587d8c9d9d48a7bd",
+  "title": "What we know about US and Israel's latest strikes on Iran",
+  "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+  "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2027-01-02T06:21:36+00:00",
+  "collected": "2027-01-02T07:18:02.525967+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
+ },
+ {
+  "id": "576a8301faa47eab",
+  "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+  "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+  "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2027-01-02T03:28:53+00:00",
+  "collected": "2027-01-02T07:18:02.525967+00:00",
+  "pillars": [
+   "Geopolitics"
+  ],
+  "evidence": {
+   "Geopolitics": [
+    "war",
+    "military"
+   ]
+  },
+  "countries": [],
+  "currencies": [],
+  "industries": []
+ },
+ {
+  "id": "c0638b4a44bd8050",
+  "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+  "summary": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+  "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2027-01-02T06:53:12+00:00",
+  "collected": "2027-01-02T07:18:02.525967+00:00",
+  "pillars": [
+   "Geopolitics"
+  ],
+  "evidence": {
+   "Geopolitics": [
+    "missile"
+   ]
+  },
+  "countries": [],
+  "currencies": [],
+  "industries": []
+ },
+ {
+  "id": "36068bb2c9e9db6b",
+  "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+  "summary": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
+  "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2027-01-02T02:33:52+00:00",
+  "collected": "2027-01-02T07:18:02.525967+00:00",
+  "pillars": [
+   "Geopolitics"
+  ],
+  "evidence": {
+   "Geopolitics": [
+    "coup"
+   ]
+  },
+  "countries": [],
+  "currencies": [],
+  "industries": []
+ },
+ {
+  "id": "94171d9c1c022602",
+  "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
+  "summary": "Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet.",
+  "url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2027-01-02T01:47:25+00:00",
+  "collected": "2027-01-02T07:18:02.525967+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [
+   "Canada"
+  ],
+  "currencies": [
+   "CAD"
+  ],
+  "industries": []
+ },
+ {
+  "id": "eab6745713fccff7",
+  "title": "David Miliband says 2027 'shaping up to be year of living dangerously'",
+  "summary": "The former UK foreign secretary says \"no one is really in charge\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+  "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2027-01-02T06:01:22+00:00",
+  "collected": "2027-01-02T07:18:02.525967+00:00",
+  "pillars": [
+   "Geopolitics"
+  ],
+  "evidence": {
+   "Geopolitics": [
+    "invasion"
+   ]
+  },
+  "countries": [
+   "UK"
+  ],
+  "currencies": [
+   "GBP"
+  ],
+  "industries": []
  }
 ]
