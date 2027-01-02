@@ -496,5 +496,24 @@
   "countries": [],
   "currencies": [],
   "industries": []
+ },
+ {
+  "id": "fdfdde4bb5def5c4",
+  "title": "The tour guides who open the UN’s doors to the world",
+  "summary": "In 1962, a visitor to the UN Headquarters named Ray sent a postcard from New York to Freddie Harrington in Massachusetts, writing “This is the United Nations, where people from all over the world come together to keep the peace and do good for needy children and other people all over the world.”",
+  "url": "https://news.un.org/feed/view/en/story/2027/01/1169095",
+  "source": "UN News",
+  "source_type": "news",
+  "institution": "United Nations",
+  "feed_url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+  "published": "2027-01-01T12:00:00+00:00",
+  "collected": "2027-01-02T01:22:06.488116+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
  }
 ]
