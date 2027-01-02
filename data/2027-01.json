@@ -692,5 +692,77 @@
   "countries": [],
   "currencies": [],
   "industries": []
+ },
+ {
+  "id": "c51ae99f5b6eabba",
+  "title": "Middle East conflict could tip world closer to recession, economist warns",
+  "summary": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Professor Mohamed El-Erian says.",
+  "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o",
+  "source": "BBC Business",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+  "published": "2027-01-02T10:51:56+00:00",
+  "collected": "2027-01-02T13:07:39.120454+00:00",
+  "pillars": [
+   "Growth",
+   "Geopolitics"
+  ],
+  "evidence": {
+   "Growth": [
+    "recession"
+   ],
+   "Geopolitics": [
+    "conflict"
+   ]
+  },
+  "countries": [],
+  "currencies": [],
+  "industries": [
+   "Energy",
+   "Housing"
+  ]
+ },
+ {
+  "id": "cf444bc9b09db233",
+  "title": "How fresh attacks on Iran by US and Israel have unfolded",
+  "summary": "The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.",
+  "url": "https://www.bbc.co.uk/news/videos/c699915z3329o",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2027-01-02T11:15:04+00:00",
+  "collected": "2027-01-02T13:07:39.120454+00:00",
+  "pillars": [
+   "Geopolitics"
+  ],
+  "evidence": {
+   "Geopolitics": [
+    "missile"
+   ]
+  },
+  "countries": [],
+  "currencies": [],
+  "industries": []
+ },
+ {
+  "id": "8c8c54f259cef2d0",
+  "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+  "summary": "Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness and support from locals.",
+  "url": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2027-01-01T22:23:24+00:00",
+  "collected": "2027-01-02T13:07:39.120454+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
  }
 ]
