@@ -654,5 +654,43 @@
    "GBP"
   ],
   "industries": []
+ },
+ {
+  "id": "9c294cf43821e0c9",
+  "title": "Smokejumping and other unusual career paths to new US Congress",
+  "summary": "New members to be sworn in on Sunday include a firefighter, a musician and a sticker boss.",
+  "url": "https://www.bbc.co.uk/news/articles/c6g77g90g8r5o",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2027-01-02T08:45:58+00:00",
+  "collected": "2027-01-02T09:54:52.059139+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
+ },
+ {
+  "id": "280c16260c0f3708",
+  "title": "How Pepsi lost its fizz in the soda wars",
+  "summary": "The brand faces the loss of major contracts, a shift in consumer habits and household cost of living pressures.",
+  "url": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o",
+  "source": "BBC World",
+  "source_type": "news",
+  "institution": "BBC",
+  "feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+  "published": "2027-01-02T01:07:52+00:00",
+  "collected": "2027-01-02T09:54:52.059139+00:00",
+  "pillars": [
+   "Unclassified"
+  ],
+  "evidence": {},
+  "countries": [],
+  "currencies": [],
+  "industries": []
  }
 ]

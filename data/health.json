@@ -1,6 +1,6 @@
 {
- "run": "2027-01-02T07:18:02.525967+00:00",
- "new": 6,
+ "run": "2027-01-02T09:54:52.059139+00:00",
+ "new": 2,
  "sources": [
   {
    "source": "Federal Reserve press",
@@ -112,9 +112,9 @@
   },
   {
    "source": "UN News",
-   "ok": false,
-   "items": 0,
-   "error": "not well-formed (invalid token): line 1, column 0"
+   "ok": true,
+   "items": 30,
+   "error": ""
   }
  ]
 }
